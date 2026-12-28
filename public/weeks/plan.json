@@ -1,0 +1,535 @@
+{
+ "format": "grounded-study-plan",
+ "version": 1,
+ "weeks": [
+  {
+   "week": 1,
+   "start": "2027-01-04",
+   "end": "2027-01-10",
+   "label": "Week 01 (4–10 January 2027)",
+   "theme": "Foundations: value, evidence and clear thinking",
+   "topics": [
+    {
+     "title": "What money later is worth today",
+     "subject": "Financial Mathematics",
+     "stream": "academic"
+    },
+    {
+     "title": "Interviews that reveal the truth",
+     "subject": "Entrepreneurship",
+     "stream": "independent"
+    },
+    {
+     "title": "How the three financial statements connect",
+     "subject": "Financial Markets",
+     "stream": "academic"
+    },
+    {
+     "title": "Prompts that work every time",
+     "subject": "Technology and AI",
+     "stream": "independent"
+    },
+    {
+     "title": "When an average misleads",
+     "subject": "Statistics",
+     "stream": "academic"
+    },
+    {
+     "title": "Breaking a problem into parts",
+     "subject": "Business",
+     "stream": "independent"
+    },
+    {
+     "title": "Explaining your work in 30 seconds",
+     "subject": "Communication",
+     "stream": "independent"
+    }
+   ],
+   "file": "weeks/week-01_2027-01-04_to_2027-01-10.json"
+  },
+  {
+   "week": 2,
+   "start": "2027-01-11",
+   "end": "2027-01-17",
+   "label": "Week 02 (11–17 January 2027)",
+   "theme": "Reading people and prices",
+   "topics": [
+    {
+     "title": "Bond prices and interest rates",
+     "subject": "Financial Markets",
+     "stream": "academic"
+    },
+    {
+     "title": "Limits and rates of change",
+     "subject": "Mathematics",
+     "stream": "academic"
+    },
+    {
+     "title": "Spread and standard deviation",
+     "subject": "Statistics",
+     "stream": "academic"
+    },
+    {
+     "title": "Needs before spending: a money system",
+     "subject": "Personal finance",
+     "stream": "independent"
+    },
+    {
+     "title": "Finding the smallest version worth building",
+     "subject": "Entrepreneurship",
+     "stream": "independent"
+    },
+    {
+     "title": "Asking AI for evidence you can check",
+     "subject": "Technology and AI",
+     "stream": "independent"
+    },
+    {
+     "title": "Opening a talk so people listen",
+     "subject": "Communication",
+     "stream": "independent"
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "start": "2027-01-18",
+   "end": "2027-01-24",
+   "label": "Week 03 (18–24 January 2027)",
+   "theme": "Cash, risk and habits",
+   "topics": [
+    {
+     "title": "Annuities and loan repayments",
+     "subject": "Financial Mathematics",
+     "stream": "academic"
+    },
+    {
+     "title": "Expected value and risk",
+     "subject": "Financial Engineering",
+     "stream": "academic"
+    },
+    {
+     "title": "Probability rules",
+     "subject": "Statistics",
+     "stream": "academic"
+    },
+    {
+     "title": "How habits form and break",
+     "subject": "Psychology",
+     "stream": "independent"
+    },
+    {
+     "title": "How a business makes money",
+     "subject": "Business",
+     "stream": "independent"
+    },
+    {
+     "title": "SQL: totals by group",
+     "subject": "Technology and AI",
+     "stream": "independent"
+    },
+    {
+     "title": "Writing half as much",
+     "subject": "Communication",
+     "stream": "independent"
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "start": "2027-01-25",
+   "end": "2027-01-31",
+   "label": "Week 04 (25–31 January 2027)",
+   "theme": "Testing ideas",
+   "topics": [
+    {
+     "title": "Correlation and simple regression",
+     "subject": "Econometrics",
+     "stream": "academic"
+    },
+    {
+     "title": "Forward contracts",
+     "subject": "Financial Engineering",
+     "stream": "academic"
+    },
+    {
+     "title": "Derivatives for finding a maximum",
+     "subject": "Mathematics",
+     "stream": "academic"
+    },
+    {
+     "title": "Supply, demand and price",
+     "subject": "Economics",
+     "stream": "independent"
+    },
+    {
+     "title": "Choosing one number that matters",
+     "subject": "Entrepreneurship",
+     "stream": "independent"
+    },
+    {
+     "title": "SQL: joining tables",
+     "subject": "Technology and AI",
+     "stream": "independent"
+    },
+    {
+     "title": "Negotiation: your walk-away point",
+     "subject": "Communication",
+     "stream": "independent"
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "start": "2027-02-01",
+   "end": "2027-02-07",
+   "label": "Week 05 (1–7 February 2027)",
+   "theme": "Markets and power",
+   "topics": [
+    {
+     "title": "Reading an annual report",
+     "subject": "Financial Markets",
+     "stream": "academic"
+    },
+    {
+     "title": "Net present value and rate of return",
+     "subject": "Financial Mathematics",
+     "stream": "academic"
+    },
+    {
+     "title": "Reading regression results",
+     "subject": "Econometrics",
+     "stream": "academic"
+    },
+    {
+     "title": "Why trade routes matter",
+     "subject": "Geopolitics",
+     "stream": "independent"
+    },
+    {
+     "title": "What gives a company a lasting advantage",
+     "subject": "Business",
+     "stream": "independent"
+    },
+    {
+     "title": "Personal data and the law in Kenya",
+     "subject": "Technology and AI",
+     "stream": "independent"
+    },
+    {
+     "title": "Handling “it is too expensive”",
+     "subject": "Communication",
+     "stream": "independent"
+    }
+   ]
+  },
+  {
+   "week": 6,
+   "start": "2027-02-08",
+   "end": "2027-02-14",
+   "label": "Week 06 (8–14 February 2027)",
+   "theme": "Options and choices",
+   "topics": [
+    {
+     "title": "Call and put options",
+     "subject": "Financial Engineering",
+     "stream": "academic"
+    },
+    {
+     "title": "The normal distribution",
+     "subject": "Statistics",
+     "stream": "academic"
+    },
+    {
+     "title": "Vectors and matrices",
+     "subject": "Mathematics",
+     "stream": "academic"
+    },
+    {
+     "title": "How to argue well",
+     "subject": "Philosophy",
+     "stream": "independent"
+    },
+    {
+     "title": "Pricing something new",
+     "subject": "Entrepreneurship",
+     "stream": "independent"
+    },
+    {
+     "title": "Choosing the right chart",
+     "subject": "Technology and AI",
+     "stream": "independent"
+    },
+    {
+     "title": "Giving useful feedback",
+     "subject": "Communication",
+     "stream": "independent"
+    }
+   ]
+  },
+  {
+   "week": 7,
+   "start": "2027-02-15",
+   "end": "2027-02-21",
+   "label": "Week 07 (15–21 February 2027)",
+   "theme": "Halfway: join it together",
+   "topics": [
+    {
+     "title": "Valuing a company with multiples",
+     "subject": "Financial Markets",
+     "stream": "academic"
+    },
+    {
+     "title": "Bond duration",
+     "subject": "Financial Mathematics",
+     "stream": "academic"
+    },
+    {
+     "title": "Sampling and bias",
+     "subject": "Statistics",
+     "stream": "academic"
+    },
+    {
+     "title": "East Africa’s economic history",
+     "subject": "History",
+     "stream": "independent"
+    },
+    {
+     "title": "Unit economics",
+     "subject": "Business",
+     "stream": "independent"
+    },
+    {
+     "title": "Giving AI your own documents",
+     "subject": "Technology and AI",
+     "stream": "independent"
+    },
+    {
+     "title": "The one-page memo",
+     "subject": "Communication",
+     "stream": "independent"
+    }
+   ]
+  },
+  {
+   "week": 8,
+   "start": "2027-02-22",
+   "end": "2027-02-28",
+   "label": "Week 08 (22–28 February 2027)",
+   "theme": "Building and defending a model",
+   "topics": [
+    {
+     "title": "Discounted cash flow",
+     "subject": "Financial Markets",
+     "stream": "academic"
+    },
+    {
+     "title": "Matrix methods in finance",
+     "subject": "Mathematics",
+     "stream": "academic"
+    },
+    {
+     "title": "Omitted variables",
+     "subject": "Econometrics",
+     "stream": "academic"
+    },
+    {
+     "title": "Bias in decisions",
+     "subject": "Psychology",
+     "stream": "independent"
+    },
+    {
+     "title": "Running a fair product test",
+     "subject": "Entrepreneurship",
+     "stream": "independent"
+    },
+    {
+     "title": "AI agents and human approval",
+     "subject": "Technology and AI",
+     "stream": "independent"
+    },
+    {
+     "title": "Giving bad news",
+     "subject": "Communication",
+     "stream": "independent"
+    }
+   ]
+  },
+  {
+   "week": 9,
+   "start": "2027-03-01",
+   "end": "2027-03-07",
+   "label": "Week 09 (1–7 March 2027)",
+   "theme": "Portfolios and policy",
+   "topics": [
+    {
+     "title": "Diversification and correlation",
+     "subject": "Financial Engineering",
+     "stream": "academic"
+    },
+    {
+     "title": "Confidence intervals",
+     "subject": "Statistics",
+     "stream": "academic"
+    },
+    {
+     "title": "Interest rate conversions",
+     "subject": "Financial Mathematics",
+     "stream": "academic"
+    },
+    {
+     "title": "Inflation and the central bank",
+     "subject": "Economics",
+     "stream": "independent"
+    },
+    {
+     "title": "Running a project with others",
+     "subject": "Business",
+     "stream": "independent"
+    },
+    {
+     "title": "Cleaning messy data",
+     "subject": "Technology and AI",
+     "stream": "independent"
+    },
+    {
+     "title": "Asking for an introduction",
+     "subject": "Communication",
+     "stream": "independent"
+    }
+   ]
+  },
+  {
+   "week": 10,
+   "start": "2027-03-08",
+   "end": "2027-03-14",
+   "label": "Week 10 (8–14 March 2027)",
+   "theme": "Evidence and ethics",
+   "topics": [
+    {
+     "title": "How banks and insurers earn",
+     "subject": "Financial Markets",
+     "stream": "academic"
+    },
+    {
+     "title": "Hypothesis tests",
+     "subject": "Statistics",
+     "stream": "academic"
+    },
+    {
+     "title": "Time series basics",
+     "subject": "Econometrics",
+     "stream": "academic"
+    },
+    {
+     "title": "Ethics when advising clients",
+     "subject": "Philosophy",
+     "stream": "independent"
+    },
+    {
+     "title": "Why customers leave",
+     "subject": "Entrepreneurship",
+     "stream": "independent"
+    },
+    {
+     "title": "Measuring if AI saves money",
+     "subject": "Technology and AI",
+     "stream": "independent"
+    },
+    {
+     "title": "Client agreements in plain words",
+     "subject": "Communication",
+     "stream": "independent"
+    }
+   ]
+  },
+  {
+   "week": 11,
+   "start": "2027-03-15",
+   "end": "2027-03-21",
+   "label": "Week 11 (15–21 March 2027)",
+   "theme": "Working across borders",
+   "topics": [
+    {
+     "title": "Pricing an option in one step",
+     "subject": "Financial Engineering",
+     "stream": "academic"
+    },
+    {
+     "title": "Integration and area",
+     "subject": "Mathematics",
+     "stream": "academic"
+    },
+    {
+     "title": "Growing payments",
+     "subject": "Financial Mathematics",
+     "stream": "academic"
+    },
+    {
+     "title": "China and Africa: trade and finance",
+     "subject": "Geopolitics",
+     "stream": "independent"
+    },
+    {
+     "title": "Entering a new market",
+     "subject": "Business",
+     "stream": "independent"
+    },
+    {
+     "title": "A dashboard for a director",
+     "subject": "Technology and AI",
+     "stream": "independent"
+    },
+    {
+     "title": "Leading a meeting to a decision",
+     "subject": "Communication",
+     "stream": "independent"
+    }
+   ]
+  },
+  {
+   "week": 12,
+   "start": "2027-03-22",
+   "end": "2027-03-28",
+   "label": "Week 12 (22–28 March 2027)",
+   "theme": "Prove it",
+   "topics": [
+    {
+     "title": "Simulation for risk",
+     "subject": "Financial Engineering",
+     "stream": "academic"
+    },
+    {
+     "title": "A full regression, start to finish",
+     "subject": "Econometrics",
+     "stream": "academic"
+    },
+    {
+     "title": "Optimisation with limits",
+     "subject": "Mathematics",
+     "stream": "academic"
+    },
+    {
+     "title": "Investing your first KES 10,000",
+     "subject": "Personal finance",
+     "stream": "independent"
+    },
+    {
+     "title": "Your launch story",
+     "subject": "Entrepreneurship",
+     "stream": "independent"
+    },
+    {
+     "title": "Your best AI tool, explained",
+     "subject": "Technology and AI",
+     "stream": "independent"
+    },
+    {
+     "title": "A five-minute talk without notes",
+     "subject": "Communication",
+     "stream": "independent"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3182 @@
+{
+ "format": "grounded-study-week",
+ "version": 1,
+ "week": 1,
+ "start": "2027-01-04",
+ "end": "2027-01-10",
+ "label": "Week 01 (4–10 January 2027)",
+ "theme": "Foundations: value, evidence and clear thinking",
+ "topics": [
+  {
+   "id": "time-value",
+   "stream": "academic",
+   "subject": "Financial Mathematics",
+   "title": "What money later is worth today",
+   "goal": "Value any single future payment today and explain the answer to someone outside finance.",
+   "steps": [
+    {
+     "title": "Growing money forward",
+     "text": "Money today can earn a return, so it grows. Future value = present value × (1 + r)^n, where r is the rate for each period and n is the number of periods. KES 10,000 at 8% for three years becomes 10,000 × 1.08³ = KES 12,597.12.",
+     "task": "Work out KES 50,000 at 10% for two years by hand."
+    },
+    {
+     "title": "Why compounding beats simple interest",
+     "text": "With compound interest you earn interest on earlier interest. Simple interest on the same KES 10,000 gives only KES 12,400 after three years. The gap widens every year, because growth is built on a larger base.",
+     "task": "Work out both versions for five years and compare the gap."
+    },
+    {
+     "title": "Bringing money back to today",
+     "text": "Turn the formula round: present value = future value ÷ (1 + r)^n. KES 100,000 due in three years, at 12%, is worth 100,000 ÷ 1.12³ = about KES 71,178 today. A higher rate or a longer wait makes it worth less today.",
+     "task": "Decide: KES 80,000 now, or KES 100,000 in two years at 10%?"
+    }
+   ],
+   "learn": [
+    {
+     "tool": "OpenStax, Principles of Finance 2e, section 7.2",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Read section 7.2. Stop at each worked example and try it before you look.",
+     "url": "https://openstax.org/books/principles-finance-2e/pages/7-2-time-value-of-money-tvm-basics",
+     "way": "Read"
+    },
+    {
+     "tool": "Hands-on",
+     "where": "Desk",
+     "min": 10,
+     "do": "Build a small Excel sheet with cells for amount, rate and years. Change one input at a time and note what moves most.",
+     "way": "Practise"
+    },
+    {
+     "tool": "Claude",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Paste this prompt and answer out loud or in writing.",
+     "prompt": "Quiz me one question at a time. Wait for my answer, tell me what is wrong and why, then ask a harder one. Stop after five questions and list my gaps. Topic: present value and future value of a single payment, using Kenyan shilling examples.",
+     "way": "AI"
+    },
+    {
+     "tool": "Mentor",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Ask Victor: \"How do you choose the discount rate for a Kenyan company, and what mistake do juniors make?\"",
+     "way": "Talk"
+    },
+    {
+     "way": "Watch",
+     "tool": "OpenStax video list",
+     "where": "Desk",
+     "min": 15,
+     "do": "Open the chapter’s videos. Follow the one that solves time value problems in Excel, pausing to do each example first.",
+     "url": "https://openstax.org/books/principles-finance-2e/pages/7-video-activity"
+    },
+    {
+     "way": "Real data",
+     "tool": "Central Bank of Kenya",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "See how Treasury bills are sold below the amount you get back. Explain why that gap is the price of waiting.",
+     "url": "https://www.centralbank.go.ke/treasury-bills/"
+    },
+    {
+     "way": "Practise",
+     "tool": "Pen and paper",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Without a calculator, estimate what KES 100,000 in two years is worth today at 10%. Then work it out exactly."
+    },
+    {
+     "way": "Build",
+     "tool": "AI and a spreadsheet",
+     "where": "Desk",
+     "min": 30,
+     "do": "Build a small calculator that compares cash now with cash later. Test it on the numbers in this lesson before you trust it."
+    },
+    {
+     "way": "Teach",
+     "tool": "A friend or sibling",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Explain in two minutes why KES 1,000 today beats KES 1,000 next year. Ask them to repeat it back."
+    },
+    {
+     "way": "Observe",
+     "tool": "Real offers around you",
+     "where": "Anywhere",
+     "min": 15,
+     "do": "Find one “pay later” or instalment offer. Compare its total with the cash price and work out what waiting costs."
+    }
+   ],
+   "facts": [
+    "Future value = present value × (1 + r)^n, with r the rate per period and n the number of periods.",
+    "Present value = future value ÷ (1 + r)^n.",
+    "Compound interest is interest earned on earlier interest.",
+    "A higher rate or more periods raises future value and lowers present value.",
+    "KES 10,000 at 8% for 3 years is KES 12,597.12 compounded and KES 12,400 with simple interest.",
+    "KES 100,000 due in 3 years at 12% is worth about KES 71,178 today.",
+    "The rate and the number of periods must use the same unit of time.",
+    "Treasury bills in Kenya are sold below face value: you pay less now and receive the full face value at maturity, after 91, 182 or 364 days."
+   ],
+   "sources": [
+    {
+     "name": "OpenStax, Principles of Finance 2e, section 7.2",
+     "url": "https://openstax.org/books/principles-finance-2e/pages/7-2-time-value-of-money-tvm-basics"
+    },
+    {
+     "name": "Central Bank of Kenya, Treasury bills",
+     "url": "https://www.centralbank.go.ke/treasury-bills/"
+    }
+   ],
+   "questions": [
+    {
+     "level": "Recall",
+     "step": 1,
+     "q": "Which formula gives the future value of one payment?",
+     "options": [
+      "PV × (1 + r)^n",
+      "PV × (1 + r × n)^2",
+      "PV ÷ (1 + r)^n",
+      "PV + r + n"
+     ],
+     "answer": 0,
+     "why": "Each period multiplies the amount by (1 + r), so n periods multiply it n times."
+    },
+    {
+     "level": "Apply",
+     "step": 1,
+     "q": "You put away KES 50,000 at 10% a year, compounded yearly. What do you have after two years?",
+     "options": [
+      "KES 60,500",
+      "KES 60,000",
+      "KES 55,000",
+      "KES 61,000"
+     ],
+     "answer": 0,
+     "why": "50,000 × 1.1 × 1.1 = 60,500. KES 60,000 is the simple interest answer."
+    },
+    {
+     "level": "Understand",
+     "step": 2,
+     "q": "Why does compound interest pull further ahead of simple interest every year?",
+     "options": [
+      "Each year earns interest on a larger base",
+      "The rate rises every year",
+      "The bank adds a yearly bonus",
+      "Simple interest falls every year"
+     ],
+     "answer": 0,
+     "why": "The rate stays the same. The base grows because past interest is added to it."
+    },
+    {
+     "level": "Apply",
+     "step": 3,
+     "q": "What is KES 100,000 due in three years worth today at 12%?",
+     "options": [
+      "About KES 71,178",
+      "About KES 64,000",
+      "About KES 88,000",
+      "About KES 140,493"
+     ],
+     "answer": 0,
+     "why": "100,000 ÷ 1.12³ = 71,178. KES 140,493 is the value if you grow it forward by mistake."
+    },
+    {
+     "level": "Scenario",
+     "step": 3,
+     "q": "A client can take KES 80,000 now or KES 100,000 in two years. They can earn 10% a year elsewhere, at similar risk. What do you advise?",
+     "options": [
+      "Wait: KES 100,000 is worth about KES 82,645 today",
+      "Take the cash: it is always better to have money now",
+      "Wait: KES 100,000 is simply more than KES 80,000",
+      "Take the cash: KES 100,000 is worth about KES 75,614 today"
+     ],
+     "answer": 0,
+     "why": "100,000 ÷ 1.1² = 82,645, which beats 80,000. Comparing the raw amounts ignores time."
+    },
+    {
+     "level": "Scenario",
+     "step": 3,
+     "q": "The same client now says they could earn 15% elsewhere. What changes?",
+     "options": [
+      "They should take the cash: the later payment is worth about KES 75,614 today",
+      "Nothing: the amounts have not changed",
+      "They should wait: a higher rate makes the later payment worth more",
+      "They should wait: only the number of years matters"
+     ],
+     "answer": 0,
+     "why": "100,000 ÷ 1.15² = 75,614, below 80,000. A higher rate lowers present value, so the advice flips."
+    }
+   ],
+   "day": "2027-01-04",
+   "deep": {
+    "question": "How do professionals put one fair price today on money that arrives later?",
+    "blocks": [
+     {
+      "title": "Move money through time",
+      "aim": "Solve for any one of the four unknowns: present value, future value, rate or number of periods.",
+      "read": [
+       {
+        "name": "OpenStax, section 7.2",
+        "look": "Follow the $1,000 at 4% example over 3, 10 and 50 years. Why does the gap explode at the end?",
+        "url": "https://openstax.org/books/principles-finance-2e/pages/7-2-time-value-of-money-tvm-basics"
+       },
+       {
+        "name": "OpenStax, section 7.3",
+        "look": "Draw the timeline for each example before you read its answer. Notice how the same four numbers answer four different questions.",
+        "url": "https://openstax.org/books/principles-finance-2e/pages/7-3-methods-for-solving-time-value-of-money-problems"
+       }
+      ],
+      "do": "Rebuild all four solvers in Excel with FV, PV, NPER and RATE. Test each one against an example from section 7.3.",
+      "check": [
+       {
+        "kind": "Work it out",
+        "q": "What is KES 250,000 due in four years worth today at 11% a year? Show the formula and the steps.",
+        "points": [
+         "I wrote PV = FV ÷ (1 + r)^n.",
+         "I used 1.11 to the power of 4, which is about 1.518.",
+         "My answer is about KES 164,683.",
+         "I checked that it is less than KES 250,000."
+        ]
+       },
+       {
+        "kind": "Work it out",
+        "q": "About how many years does money take to double at 12% a year? Explain how you know.",
+        "points": [
+         "I set 1.12^n equal to 2, or used NPER.",
+         "My answer is about 6.1 years.",
+         "I explained that the starting amount does not matter."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "A friend says KES 100,000 today and KES 100,000 in three years are the same. Reply in three sentences, with no formula.",
+        "points": [
+         "I said money today can earn a return.",
+         "I used a concrete example with an amount.",
+         "I avoided technical words."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "From one payment to a bond",
+      "aim": "Value a stream of payments and explain why bond prices fall when rates rise.",
+      "read": [
+       {
+        "name": "OpenStax, section 10.1",
+        "look": "Find the difference between face value, coupon and maturity.",
+        "url": "https://openstax.org/books/principles-finance-2e/pages/10-1-characteristics-of-bonds"
+       },
+       {
+        "name": "OpenStax, section 10.2",
+        "look": "Look for the two parts of a bond price: the coupons as a stream and the face value as a single payment.",
+        "url": "https://openstax.org/books/principles-finance-2e/pages/10-2-bond-valuation"
+       }
+      ],
+      "do": "Price a three-year bond in Excel: face value KES 100,000, 12% coupon paid once a year. Do it at 10%, 12% and 14%.",
+      "check": [
+       {
+        "kind": "Work it out",
+        "q": "What is that bond worth at a required return of 14%, and why is it below KES 100,000?",
+        "points": [
+         "I discounted three coupons of KES 12,000 and the KES 100,000 face value.",
+         "My answer is about KES 95,357.",
+         "I explained that buyers can get 14% elsewhere, so they pay less for a 12% coupon."
+        ]
+       },
+       {
+        "kind": "Work it out",
+        "q": "What is it worth at 10%? What do the three prices show together?",
+        "points": [
+         "My answer is about KES 104,974.",
+         "I noted the price equals KES 100,000 at 12%, when the coupon matches the required return.",
+         "I said price and required return move in opposite directions."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "A client bought this bond at KES 100,000. Rates rise to 14% and they panic about the loss. What do you tell them?",
+        "points": [
+         "I separated the market price today from the payments the bond still promises.",
+         "I said the lower price matters if they must sell before maturity.",
+         "I mentioned that the issuer must still be able to pay.",
+         "I asked about their need for cash before advising."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Use Kenyan numbers",
+      "aim": "Turn a Treasury bill into the same calculation and compare it with a bank deposit.",
+      "read": [
+       {
+        "name": "Central Bank of Kenya, Treasury bills",
+        "look": "Note the three lengths, the smallest amount for a non-competitive bid and what “sold at a discount” means. Then open the newest results from this page.",
+        "url": "https://www.centralbank.go.ke/treasury-bills/"
+       },
+       {
+        "name": "OpenStax, section 10.3",
+        "look": "Read how a yield curve compares short and long maturities. Sketch one from the three bill rates.",
+        "url": "https://openstax.org/books/principles-finance-2e/pages/10-3-using-the-yield-curve"
+       }
+      ],
+      "do": "Make a table for 91, 182 and 364 days: rate, price for each KES 100,000 of face value, and gain. For a part-year, use price = face value ÷ (1 + rate × days ÷ 365).",
+      "check": [
+       {
+        "kind": "Work it out",
+        "q": "As a practice rate, use 9%. What would a 364-day bill with a face value of KES 100,000 cost?",
+        "points": [
+         "I used 364 ÷ 365 for the time.",
+         "My answer is about KES 91,764.",
+         "I said the gain is about KES 8,236."
+        ]
+       },
+       {
+        "kind": "Recall",
+        "q": "What are the bill lengths and the smallest non-competitive bid on the Central Bank page?",
+        "points": [
+         "91, 182 and 364 days.",
+         "KES 50,000, in multiples of KES 50,000."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "What does the shape of your three rates suggest, and what can it not tell you?",
+        "points": [
+         "I described whether longer bills pay more or less.",
+         "I gave one possible reason, such as expected rates or inflation.",
+         "I said a curve is not a promise about the future."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Advise the committee",
+      "aim": "Make a recommendation that survives a change in the discount rate.",
+      "read": [
+       {
+        "name": "Your own tables from this dive",
+        "look": "Which rate did you assume, and who would disagree with it?"
+       },
+       {
+        "name": "OpenStax, section 10.4",
+        "look": "Read about interest rate risk and default risk. Which one applies to each offer below?",
+        "url": "https://openstax.org/books/principles-finance-2e/pages/10-4-risks-of-interest-rates-and-default"
+       }
+      ],
+      "do": "A savings group is selling a plot. Offer A pays KES 1,200,000 now. Offer B pays KES 500,000 at the end of each of the next three years. Value both at 10%, 12% and 15%.",
+      "check": [
+       {
+        "kind": "Scenario",
+        "q": "Which offer do you recommend, and at what discount rate does your answer change?",
+        "points": [
+         "Offer B is worth about KES 1,243,426 at 10% and KES 1,141,613 at 15%.",
+         "At 12% they are almost equal: about KES 1,200,916 against KES 1,200,000.",
+         "I said the choice flips just above 12%.",
+         "I gave one clear recommendation."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "The chairperson says “B gives us KES 1.5 million, so B is obviously better.” Answer them kindly in under a minute.",
+        "points": [
+         "I agreed that the total is larger.",
+         "I explained the cost of waiting with one number.",
+         "I raised the risk that the buyer stops paying.",
+         "I ended with what they should decide next."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "Which discount rate should the group use, and what evidence would you ask for?",
+        "points": [
+         "I linked the rate to what the group could earn elsewhere at similar risk.",
+         "I suggested adding something for the buyer’s risk.",
+         "I named evidence, such as their loan rate or Treasury bill rates."
+        ]
+       }
+      ]
+     }
+    ],
+    "write": [
+     {
+      "kind": "Memo",
+      "title": "Which offer should the savings group accept?",
+      "reader": "A committee of traders and teachers with no finance training",
+      "brief": "Recommend Offer A or Offer B and show how sure you are.",
+      "outline": [
+       "Your recommendation, in the first two sentences",
+       "What each offer is worth today, in one small table",
+       "What would change your mind: the rate and the buyer’s risk",
+       "What the committee should do this week"
+      ],
+      "words": "300 to 400 words",
+      "checklist": [
+       "The recommendation comes first.",
+       "Every number has a unit and an assumption.",
+       "I show at least two discount rates.",
+       "A trader could follow it without asking me."
+      ]
+     },
+     {
+      "kind": "Essay",
+      "title": "Is it fair to say that money loses value while you wait?",
+      "reader": "A curious classmate from another degree",
+      "brief": "Argue one clear position. Use the plot sale, a Treasury bill and one example from your own life.",
+      "outline": [
+       "The question, and your answer in one sentence",
+       "The strongest reason, with a worked example",
+       "A second reason that uses real Kenyan data",
+       "The best argument against you, and your reply",
+       "Why it matters for a real decision"
+      ],
+      "words": "700 to 900 words",
+      "checklist": [
+       "My thesis is one arguable sentence.",
+       "Each paragraph has evidence and my own analysis.",
+       "I answer a fair counterargument.",
+       "Every figure names its source."
+      ]
+     },
+     {
+      "kind": "Short paper",
+      "title": "How sensitive is a bond’s price to interest rates?",
+      "reader": "A junior investment team",
+      "brief": "Test how prices of one, three and ten-year bonds react when the required return moves two points up or down.",
+      "outline": [
+       "Question and short answer",
+       "Method: cash flows, formula and assumptions",
+       "Results: one table and one chart",
+       "What it means for someone who may need to sell early",
+       "Limits of the model",
+       "Sources"
+      ],
+      "words": "1,200 to 1,500 words",
+      "checklist": [
+       "Someone could repeat my method.",
+       "The table and chart agree.",
+       "I explain why longer bonds move more.",
+       "I state at least two limits.",
+       "All sources are listed with links."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "customer-interviews",
+   "stream": "independent",
+   "subject": "Entrepreneurship",
+   "title": "Interviews that reveal the truth",
+   "goal": "Run a short interview that gives you facts about a problem, not polite opinions on your idea.",
+   "steps": [
+    {
+     "title": "Ask about the past",
+     "text": "People guess badly about their future behaviour. What they did last time is the better evidence. Start with: \"Would you walk me through the last time you…?\"",
+     "task": "Write that opening for the problem your tool solves."
+    },
+    {
+     "title": "Remove the three weak questions",
+     "text": "Avoid general questions (\"How often do you…?\"), opinions (\"What do you think of…?\") and guesses (\"Would you use…?\"). Each one invites a kind answer, not a fact.",
+     "task": "Rewrite \"Would you use an app that tracks spending?\" as a question about the past."
+    },
+    {
+     "title": "Follow the story",
+     "text": "Ask what triggered it, who was there and what happened next. Then use \"What makes you say that?\" and \"Tell me more\". Talk about their life, not your idea, and listen more than you speak.",
+     "task": "Interview one person for ten minutes. Write down three facts and their exact words."
+    }
+   ],
+   "learn": [
+    {
+     "tool": "Dave Bailey, customer interview questions",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Read the article and copy the questions you would really use.",
+     "url": "https://www.dave-bailey.com/blog/customer-interviews",
+     "way": "Read"
+    },
+    {
+     "tool": "Claude",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Rehearse before you meet a real person.",
+     "prompt": "Act as a Kenyan university student who struggles to manage money. I will interview you. Answer realistically, and be polite but vague when my question is weak. After eight questions, stop and mark each one: past behaviour, opinion, general or hypothetical. Rewrite the weak ones.",
+     "way": "AI"
+    },
+    {
+     "tool": "Hands-on",
+     "where": "Out and about",
+     "min": 15,
+     "do": "Interview one real person. Do not mention your idea until the end. Ask before you take notes.",
+     "way": "Practise"
+    },
+    {
+     "tool": "Mentor",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Ask a founder you know: \"What did customers tell you that turned out to be untrue?\"",
+     "way": "Talk"
+    },
+    {
+     "way": "Watch",
+     "tool": "Startup School video",
+     "where": "Anywhere",
+     "min": 30,
+     "do": "Watch Eric Migicovsky’s talk on talking to users. Write down every question you could ask this week.",
+     "url": "https://ericmigi.com/blog/startup-school-how-to-talk-to-users"
+    },
+    {
+     "way": "Listen",
+     "tool": "Indie Hackers podcast",
+     "where": "Anywhere",
+     "min": 30,
+     "do": "Hear or read Rob Fitzpatrick, author of The Mom Test. Take the first 30 minutes and note three questions to stop asking.",
+     "url": "https://www.indiehackers.com/podcast/154-rob-fitzpatrick-of-the-mom-test"
+    },
+    {
+     "way": "Practise",
+     "tool": "Rewrite drill",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Write five weak questions, such as “Would you use this?”, and turn each into one about the past."
+    },
+    {
+     "way": "Build",
+     "tool": "Interview guide",
+     "where": "Desk",
+     "min": 15,
+     "do": "Make a one-page guide: an opening, five questions about the past, and one request at the end."
+    },
+    {
+     "way": "Observe",
+     "tool": "A shop, stage or campus queue",
+     "where": "Anywhere",
+     "min": 15,
+     "do": "Watch how people solve one problem today. Note what they do, not what you think they want."
+    },
+    {
+     "way": "Teach",
+     "tool": "A classmate with an idea",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Listen to how they ask about their idea. Help them rewrite one question."
+    }
+   ],
+   "facts": [
+    "Past behaviour is a better predictor of future behaviour than people’s own guesses.",
+    "General questions such as \"How often do you\" are unreliable. Ask about the last time instead.",
+    "Opinion questions such as \"What do you think of\" give opinions, not facts.",
+    "Hypothetical questions such as \"Would you\" produce guesses.",
+    "Good openers ask someone to walk you through the last time they did something.",
+    "Useful follow-ups ask what triggered it, who was there and what happened afterwards.",
+    "Talk about the customer’s life rather than your idea, and listen more than you talk.",
+    "People predict their own future behaviour poorly, so what they have already tried, bought or spent time on is stronger evidence than “Would you pay for this?”.",
+    "Commitment shows seriousness: someone giving time, an introduction or money means more than praise."
+   ],
+   "sources": [
+    {
+     "name": "Dave Bailey, customer interview questions",
+     "url": "https://www.dave-bailey.com/blog/customer-interviews"
+    },
+    {
+     "name": "Indie Hackers, Rob Fitzpatrick interview",
+     "url": "https://www.indiehackers.com/podcast/154-rob-fitzpatrick-of-the-mom-test"
+    }
+   ],
+   "questions": [
+    {
+     "level": "Recall",
+     "step": 1,
+     "q": "What is the most reliable evidence of what a customer will do?",
+     "options": [
+      "What they did last time",
+      "What they say they would do",
+      "How excited they sound",
+      "How many friends they mention"
+     ],
+     "answer": 0,
+     "why": "Past behaviour is a fact. A promise about the future is a guess."
+    },
+    {
+     "level": "Understand",
+     "step": 2,
+     "q": "Which question is the strongest?",
+     "options": [
+      "Tell me about the last time you ran out of money before month end",
+      "Do you think budgeting is important?",
+      "Would you pay for a budgeting app?",
+      "How often do you budget?"
+     ],
+     "answer": 0,
+     "why": "It asks for one real event. The others ask for an opinion, a guess and a generalisation."
+    },
+    {
+     "level": "Apply",
+     "step": 2,
+     "q": "How should you rewrite \"Would you use an app that finds cheaper suppliers?\"",
+     "options": [
+      "How did you find your last supplier, and what happened?",
+      "Would you definitely use it if it were free?",
+      "Do you agree that suppliers are expensive?",
+      "How much would you pay for it?"
+     ],
+     "answer": 0,
+     "why": "It shows how they solve the problem today, which is what your tool must beat."
+    },
+    {
+     "level": "Apply",
+     "step": 3,
+     "q": "Someone says, \"It was very stressful.\" What do you say next?",
+     "options": [
+      "What made it stressful? What happened next?",
+      "My app would fix that",
+      "I understand. Next question.",
+      "Was it stressful because of the bank?"
+     ],
+     "answer": 0,
+     "why": "An open follow-up gets the story. The last option puts your answer in their mouth."
+    },
+    {
+     "level": "Scenario",
+     "step": 3,
+     "q": "Nine of ten friends say, \"I love it, I would use it.\" Nobody can recall a time they had the problem. What do you conclude?",
+     "options": [
+      "You have compliments but no evidence of a real problem yet",
+      "Demand is proven at 90%",
+      "The idea is bad and should be dropped",
+      "You need a better logo"
+     ],
+     "answer": 0,
+     "why": "Praise from friends is weak evidence. Speak to people who recently had the problem before you decide."
+    },
+    {
+     "level": "Scenario",
+     "step": 3,
+     "q": "A shop owner says stock runs out weekly, and shows you a notebook where they track it. What matters most?",
+     "options": [
+      "They already spend effort on the problem, so study the notebook",
+      "They wrote by hand, so they dislike technology",
+      "They were polite, so they will buy",
+      "They need your full list of features now"
+     ],
+     "answer": 0,
+     "why": "A home-made fix is strong evidence that the problem is real. It also shows what your tool must improve on."
+    }
+   ],
+   "day": "2027-01-05",
+   "deep": {
+    "question": "How do you find out what people truly need when they want to be polite to you?",
+    "blocks": [
+     {
+      "title": "Learn the rules from the source",
+      "aim": "Know why past behaviour is stronger evidence than opinions.",
+      "read": [
+       {
+        "name": "Dave Bailey, customer interview questions",
+        "look": "Sort each question into past fact, opinion or guess about the future.",
+        "url": "https://www.dave-bailey.com/blog/customer-interviews"
+       },
+       {
+        "name": "Indie Hackers, Rob Fitzpatrick",
+        "look": "Listen for the difference between a compliment and a commitment. Collect two examples.",
+        "url": "https://www.indiehackers.com/podcast/154-rob-fitzpatrick-of-the-mom-test"
+       }
+      ],
+      "do": "Write ten questions about a problem students face. Cross out every opinion and every “would you”. Rewrite those as questions about the last time it happened.",
+      "check": [
+       {
+        "kind": "Recall",
+        "q": "Name three kinds of question that give weak evidence, and say why.",
+        "points": [
+         "General habits, such as “How often do you…”.",
+         "Opinions, such as “What do you think of…”.",
+         "Hypothetical ones, such as “Would you…”.",
+         "I said people predict their own behaviour poorly."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "Rewrite this: “Would you use an app that tracks your school fees?”",
+        "points": [
+         "My version asks about a real past event.",
+         "It does not mention the app.",
+         "It invites a story, not a yes or no."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "Someone says “I love it, I would definitely pay”. What have you learned, and what do you ask next?",
+        "points": [
+         "I said it is weak evidence.",
+         "My next question is about what they have already tried or spent.",
+         "I asked for a small commitment, such as time or an introduction."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Watch the skill in action",
+      "aim": "Run an interview that follows the story without leading it.",
+      "read": [
+       {
+        "name": "Eric Migicovsky, how to talk to users",
+        "look": "Pause after each question he recommends. What does it uncover that a survey would miss?",
+        "url": "https://ericmigi.com/blog/startup-school-how-to-talk-to-users"
+       },
+       {
+        "name": "Duke University, informational interviewing",
+        "look": "Borrow what suits a customer interview: a short request, ending on time and thanking within a day.",
+        "url": "https://careerhub.students.duke.edu/resources/informational-interviewing-guide/"
+       }
+      ],
+      "do": "Write a one-page guide: an opening line, five questions, three follow-ups and a closing line. Then practise it aloud, playing both people.",
+      "check": [
+       {
+        "kind": "Apply",
+        "q": "Write your opening line. It should put the person at ease without revealing your idea.",
+        "points": [
+         "It says how long it will take.",
+         "It says I want to learn, not sell.",
+         "It does not describe my solution."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "You ask about the last time they missed a payment and they give a one-word answer. Give three follow-ups.",
+        "points": [
+         "One asks what triggered it.",
+         "One asks who was involved or what they did next.",
+         "One asks what they tried instead.",
+         "None of them suggests an answer."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "Ten minutes in, they ask “So what are you building?” What do you say?",
+        "points": [
+         "I stay honest and brief.",
+         "I say I will explain at the end.",
+         "I return to their story with a specific question."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Turn talk into evidence",
+      "aim": "Move from raw notes to themes you could defend.",
+      "read": [
+       {
+        "name": "GitLab handbook, analysing research",
+        "look": "Find how they group notes into themes, and how they argue against their own insights to catch bias.",
+        "url": "https://handbook.gitlab.com/handbook/product/ux/ux-research/analyzing-research-data/"
+       },
+       {
+        "name": "SAP, affinity diagramming",
+        "look": "Follow the five steps from retelling to choosing which clusters matter most.",
+        "url": "https://apphaus.sap.com/resource/affinity-diagramming"
+       }
+      ],
+      "do": "Use notes from a real conversation if you have them. If not, take quotes from the Indie Hackers interview. Write one point on each slip of paper, group them and name each group.",
+      "check": [
+       {
+        "kind": "Recall",
+        "q": "Describe the path from interview notes to an insight.",
+        "points": [
+         "One point per note, not a full transcript.",
+         "Group similar notes into themes.",
+         "Name each theme.",
+         "Argue the other side before accepting it."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "Three of five students said fees are “stressful”. Write an insight a team could act on.",
+        "points": [
+         "It names who and when.",
+         "It gives a cause or a workaround, not only a feeling.",
+         "It says how many people it rests on."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "Why should a team look for evidence against its favourite theme?",
+        "points": [
+         "We notice what confirms our idea.",
+         "A theme that survives the challenge is stronger.",
+         "It is cheaper to be wrong now than after building."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Decide with messy evidence",
+      "aim": "Make a product decision when the evidence disagrees.",
+      "read": [
+       {
+        "name": "Your interview guide and themes",
+        "look": "Which claims rest on actions, and which rest on opinions?"
+       },
+       {
+        "name": "Harvard Kennedy School, policy memos",
+        "look": "Notice the advice to measure the problem. “It is stressful” is not yet a problem statement.",
+        "url": "https://www.hks.harvard.edu/sites/default/files/Academic%20Dean%27s%20Office/communications_program/digital_resources/REV%202026_how_to_pol_mem.pdf"
+       }
+      ],
+      "do": "Case: you interviewed eight small shop owners about credit. Six praised your lending app idea. Two already keep a written debt book. One of those two offered to introduce you to three other shops. List what each fact proves.",
+      "check": [
+       {
+        "kind": "Scenario",
+        "q": "Do you build the app? Give your decision and the evidence behind it.",
+        "points": [
+         "I treated the praise as weak evidence.",
+         "I treated the debt books as proof that the problem is worth effort.",
+         "I treated the introduction as a real commitment.",
+         "I chose a small next test, not a full build."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "A partner says “Six out of eight is 75%. That is enough.” Reply in four sentences.",
+        "points": [
+         "I said what the six were actually asked.",
+         "I said eight people cannot stand for all shops.",
+         "I pointed to behaviour instead.",
+         "I proposed what to check next."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "Design the cheapest test you could run this week.",
+        "points": [
+         "It asks people to do something.",
+         "It has a number that means go and a number that means stop.",
+         "It costs little time or money."
+        ]
+       }
+      ]
+     }
+    ],
+    "write": [
+     {
+      "kind": "Memo",
+      "title": "What we learned, and what we should test next",
+      "reader": "A co-founder who has five minutes",
+      "brief": "Turn the shop credit case, or your own interviews, into one decision.",
+      "outline": [
+       "The decision you recommend",
+       "Three findings, each with the evidence behind it",
+       "What we still do not know",
+       "The next test, with the result that would stop us"
+      ],
+      "words": "350 to 450 words",
+      "checklist": [
+       "The decision is in the first paragraph.",
+       "Opinions and actions are kept apart.",
+       "I say how many people I spoke to.",
+       "The next test has a clear stop point.",
+       "No names or private details appear."
+      ]
+     },
+     {
+      "kind": "Essay",
+      "title": "Should a founder ever ask customers what they want?",
+      "reader": "New founders in a university club",
+      "brief": "Take a side. Use Fitzpatrick, Bailey or Migicovsky as evidence and answer the best objection.",
+      "outline": [
+       "Your position in one sentence",
+       "What people can tell you reliably",
+       "What they cannot",
+       "The strongest counterargument, and your reply",
+       "What a founder should do on Monday"
+      ],
+      "words": "700 to 900 words",
+      "checklist": [
+       "My thesis can be disagreed with.",
+       "I use at least two sources.",
+       "I reply to a fair objection.",
+       "I end with a practical step."
+      ]
+     },
+     {
+      "kind": "Short paper",
+      "title": "How Kenyan students manage money between fee deadlines",
+      "reader": "A product team that knows nothing about students",
+      "brief": "Plan and report a small study. If you have not interviewed anyone yet, write the plan and the question guide in full.",
+      "outline": [
+       "The problem and why it matters",
+       "Who you would speak to, how many and why",
+       "The interview guide",
+       "Findings by theme, or how you will analyse them",
+       "What you recommend",
+       "Limits and ethics: consent and privacy"
+      ],
+      "words": "1,200 to 1,500 words",
+      "checklist": [
+       "The problem is specific.",
+       "Questions ask about past behaviour.",
+       "Themes are backed by quotes or a clear method.",
+       "Consent and privacy are covered.",
+       "I say what the study cannot prove."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-statements",
+   "stream": "academic",
+   "subject": "Financial Markets",
+   "title": "How the three financial statements connect",
+   "goal": "Trace one business event through all three statements and spot when profit is not cash.",
+   "steps": [
+    {
+     "title": "Profit is the starting point",
+     "text": "The income statement ends with net income. That figure starts the cash flow statement and is added to retained earnings on the balance sheet, less any dividends.",
+     "task": "From memory, name the three statements and the one figure that links the first two."
+    },
+    {
+     "title": "Why profit and cash differ",
+     "text": "Depreciation lowers profit but no cash leaves, so it is added back. A sale on credit raises profit before cash arrives, so a rise in customer debts is taken away. Buying equipment uses cash but is not an expense all at once.",
+     "task": "List two things that lower cash but not profit straight away."
+    },
+    {
+     "title": "Closing the loop",
+     "text": "Cash flows from operating, investing and financing add up to the change in cash. The closing cash figure is the cash line on the balance sheet. If it does not match, something is wrong.",
+     "task": "Open Safaricom’s 2025 statements. Find profit for the year (page 197) and the closing cash balance (page 203)."
+    }
+   ],
+   "learn": [
+    {
+     "tool": "William & Mary, how the three statements are linked",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Read the article once, then redraw the links between statements from memory.",
+     "url": "https://online.mason.wm.edu/blog/how-are-the-three-financial-statements-linked",
+     "way": "Read"
+    },
+    {
+     "tool": "Report",
+     "where": "Desk",
+     "min": 15,
+     "do": "Use the real thing: statement of comprehensive income on page 197, financial position on 198 to 199, cash flows on 203.",
+     "url": "https://www.safaricom.co.ke/annualreport_2025/wp-content/uploads/2025/08/safaricom-financial-statements.pdf",
+     "way": "Real data"
+    },
+    {
+     "tool": "Claude",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Paste this prompt and trace each event yourself first.",
+     "prompt": "Give me one business event at a time, such as a credit sale or buying a machine with a loan. I will say how it changes the income statement, cash flow statement and balance sheet. Mark me strictly and explain any mistake. Do five events.",
+     "way": "AI"
+    },
+    {
+     "tool": "Mentor",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Ask Victor: \"When you open a company’s accounts, what are the first three lines you check, and why?\"",
+     "way": "Talk"
+    },
+    {
+     "way": "Watch",
+     "tool": "Ryan O’Connell, CFA",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Watch the 10-minute walk-through. Pause before each link and predict which statement moves.",
+     "url": "https://ryanoconnellfinance.com/video/the-3-financial-statements-explained-how-they-connect/"
+    },
+    {
+     "way": "Course",
+     "tool": "NYU, Aswath Damodaran",
+     "where": "Desk",
+     "min": 20,
+     "do": "Take session 1, the overview of financial statements. Later sessions come with slides and tests.",
+     "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastacctg.htm"
+    },
+    {
+     "way": "Practise",
+     "tool": "Flashcards",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Make six cards: an event on the front, the three statements it changes on the back."
+    },
+    {
+     "way": "Build",
+     "tool": "Three-statement mini model",
+     "where": "Desk",
+     "min": 30,
+     "do": "In Excel, link one year of profit, cash flow and balance sheet for a small shop. It works when the balance sheet balances."
+    },
+    {
+     "way": "Teach",
+     "tool": "Record a voice note",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Explain how a profitable business can run out of cash, in one minute, with no notes."
+    },
+    {
+     "way": "Observe",
+     "tool": "A small business",
+     "where": "Anywhere",
+     "min": 15,
+     "do": "Ask an owner who owes them money and who they owe. Place each answer on a statement."
+    }
+   ],
+   "facts": [
+    "Net income is the last line of the income statement, starts the cash flow statement, and feeds retained earnings on the balance sheet.",
+    "Depreciation is a non-cash charge. It is added back in operating cash flow and lowers asset values on the balance sheet.",
+    "Capital expenditure is an investing cash outflow and increases property, plant and equipment.",
+    "A rise in receivables lowers operating cash flow compared with profit.",
+    "Debt and equity raised appear in financing cash flow and in liabilities or equity.",
+    "The closing cash balance on the cash flow statement equals cash on the balance sheet.",
+    "Assets always equal liabilities plus equity.",
+    "A credit sale raises net income but not cash until the customer pays, so operating cash flow is lower than profit."
+   ],
+   "sources": [
+    {
+     "name": "William & Mary, how the three statements are linked",
+     "url": "https://online.mason.wm.edu/blog/how-are-the-three-financial-statements-linked"
+    },
+    {
+     "name": "Safaricom financial statements, year ended 31 March 2025",
+     "url": "https://www.safaricom.co.ke/annualreport_2025/wp-content/uploads/2025/08/safaricom-financial-statements.pdf"
+    },
+    {
+     "name": "Ryan O’Connell, CFA, how the statements connect",
+     "url": "https://ryanoconnellfinance.com/video/the-3-financial-statements-explained-how-they-connect/"
+    }
+   ],
+   "questions": [
+    {
+     "level": "Recall",
+     "step": 1,
+     "q": "Which figure ends the income statement and starts the cash flow statement?",
+     "options": [
+      "Net income",
+      "Revenue",
+      "Closing cash",
+      "Total assets"
+     ],
+     "answer": 0,
+     "why": "Net income is carried to the top of the cash flow statement, then adjusted to reach cash."
+    },
+    {
+     "level": "Understand",
+     "step": 2,
+     "q": "Why is depreciation added back in the cash flow statement?",
+     "options": [
+      "It lowered profit, but no cash left the business",
+      "It is a cash refund from the tax authority",
+      "It increases the value of the asset",
+      "It is a type of loan"
+     ],
+     "answer": 0,
+     "why": "The cash left when the asset was bought. Depreciation only spreads that cost over time."
+    },
+    {
+     "level": "Apply",
+     "step": 2,
+     "q": "Net income is KES 500,000, depreciation is KES 100,000 and receivables rose by KES 200,000. Nothing else changed. What is operating cash flow?",
+     "options": [
+      "KES 400,000",
+      "KES 800,000",
+      "KES 600,000",
+      "KES 200,000"
+     ],
+     "answer": 0,
+     "why": "500,000 + 100,000 − 200,000 = 400,000. The rise in receivables is profit not yet collected."
+    },
+    {
+     "level": "Apply",
+     "step": 3,
+     "q": "That company buys a machine for KES 300,000 in cash and started with KES 50,000. What is its closing cash?",
+     "options": [
+      "KES 150,000",
+      "KES 100,000",
+      "KES 450,000",
+      "KES 350,000"
+     ],
+     "answer": 0,
+     "why": "50,000 + 400,000 − 300,000 = 150,000. This is also the cash line on the balance sheet."
+    },
+    {
+     "level": "Scenario",
+     "step": 2,
+     "q": "A supplier to supermarkets doubles its sales and reports record profit, but cannot pay salaries. What is the likeliest cause?",
+     "options": [
+      "Customers buy on credit and have not yet paid",
+      "Its depreciation is too high",
+      "Its profit must be false",
+      "It has too much equity"
+     ],
+     "answer": 0,
+     "why": "Fast growth on credit ties cash up in receivables. Check that before you accuse anyone of false accounts."
+    },
+    {
+     "level": "Scenario",
+     "step": 3,
+     "q": "You review a model. Closing cash on the cash flow statement is KES 2.1 million, but the balance sheet shows KES 1.8 million. What do you do?",
+     "options": [
+      "Stop and trace the KES 300,000 gap before using the model",
+      "Use the average of the two",
+      "Change the balance sheet to 2.1 million and move on",
+      "Ignore it: small gaps are normal"
+     ],
+     "answer": 0,
+     "why": "The two figures must be equal. Typing over the gap hides the mistake that caused it."
+    }
+   ],
+   "day": "2027-01-06",
+   "deep": {
+    "question": "How can a company report a healthy profit and still run out of cash?",
+    "blocks": [
+     {
+      "title": "Rebuild the links",
+      "aim": "Draw the three statements and every link between them from memory.",
+      "read": [
+       {
+        "name": "William & Mary, how the statements are linked",
+        "look": "List each link as “this line here becomes that line there”.",
+        "url": "https://online.mason.wm.edu/blog/how-are-the-three-financial-statements-linked"
+       },
+       {
+        "name": "Ryan O’Connell, CFA",
+        "look": "Pause before each link and predict which statement moves.",
+        "url": "https://ryanoconnellfinance.com/video/the-3-financial-statements-explained-how-they-connect/"
+       }
+      ],
+      "do": "Draw three boxes on one page. Trace depreciation of KES 100,000 and a credit sale of KES 300,000 through all three. Leave tax out.",
+      "check": [
+       {
+        "kind": "Recall",
+        "q": "Name the links between the three statements.",
+        "points": [
+         "Net income starts the cash flow statement.",
+         "Net income, less dividends, adds to retained earnings.",
+         "Closing cash equals cash on the balance sheet.",
+         "Capital spending raises property, plant and equipment."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "Trace the KES 300,000 credit sale before the customer pays.",
+        "points": [
+         "Revenue and profit rise by KES 300,000, before any costs.",
+         "Receivables rise by KES 300,000.",
+         "Operating cash does not change.",
+         "The balance sheet still balances through retained earnings."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "Why is depreciation added back in the cash flow statement?",
+        "points": [
+         "It lowered profit.",
+         "No cash left the business this year.",
+         "The cash left when the asset was bought."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Prepare a cash flow statement",
+      "aim": "Turn profit into operating cash without looking up the rules.",
+      "read": [
+       {
+        "name": "OpenStax Accounting, section 16.3",
+        "look": "Follow Propensity Company line by line. Cover the answers and predict each plus or minus sign.",
+        "url": "https://openstax.org/books/principles-financial-accounting/pages/16-3-prepare-the-statement-of-cash-flows-using-the-indirect-method"
+       },
+       {
+        "name": "OpenStax Finance, section 5.5",
+        "look": "Compare Clear Lake Sporting Goods. Which section brought cash in, and which used it?",
+        "url": "https://openstax.org/books/principles-finance-2e/pages/5-5-the-statement-of-cash-flows"
+       }
+      ],
+      "do": "Close the page. Rebuild Propensity’s operating section from the list of changes, then compare. Section 16.3 also has practice problems under “Your Turn”.",
+      "check": [
+       {
+        "kind": "Work it out",
+        "q": "Profit is KES 2.4 million and depreciation KES 0.5 million. Receivables rose 3.1, inventory rose 0.9 and payables rose 0.7. What is operating cash flow?",
+        "points": [
+         "I added back depreciation of 0.5.",
+         "I subtracted the increases in receivables and inventory.",
+         "I added the increase in payables.",
+         "My answer is minus KES 0.4 million."
+        ]
+       },
+       {
+        "kind": "Work it out",
+        "q": "The same company buys equipment for KES 1.5 million and borrows KES 2 million. What happens to its cash?",
+        "points": [
+         "Investing is minus KES 1.5 million.",
+         "Financing is plus KES 2 million.",
+         "Cash rises by KES 0.1 million.",
+         "I noted that the loan is hiding the weak operations."
+        ]
+       },
+       {
+        "kind": "Recall",
+        "q": "State the rule for current assets and current liabilities.",
+        "points": [
+         "Asset up: subtract. Asset down: add.",
+         "Liability up: add. Liability down: subtract."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Read a real annual report",
+      "aim": "Find the same links inside Safaricom’s statements.",
+      "read": [
+       {
+        "name": "Safaricom, year ended 31 March 2025",
+        "look": "Open pages 197 to 199 and 203. Write down profit for the year, cash from operations, capital spending and closing cash.",
+        "url": "https://www.safaricom.co.ke/annualreport_2025/wp-content/uploads/2025/08/safaricom-financial-statements.pdf"
+       },
+       {
+        "name": "Aswath Damodaran, accounting class",
+        "look": "Take session 1. Ask of each statement: which question is it answering?",
+        "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastacctg.htm"
+       }
+      ],
+      "do": "Build a five-line table: profit, cash from operations, the gap, capital spending, and dividends paid. Use group figures only and note the page of each number.",
+      "check": [
+       {
+        "kind": "Apply",
+        "q": "Explain the gap between Safaricom’s profit and its cash from operations.",
+        "points": [
+         "I quoted both figures with units and page numbers.",
+         "I named depreciation and amortisation as one cause.",
+         "I named at least one more adjustment from the statement."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "Prove that closing cash agrees between two statements.",
+        "points": [
+         "I found it in the cash flow statement.",
+         "I found the matching balance sheet items.",
+         "If they differ, I looked for the note that explains it, such as overdrafts."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "What does the cash flow statement tell a lender that profit does not?",
+        "points": [
+         "Whether operations produce the cash to repay.",
+         "How much is spent on assets.",
+         "How much depends on new borrowing."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Warn the owner",
+      "aim": "Give calm, useful advice from three pages of numbers.",
+      "read": [
+       {
+        "name": "Your table and the KES 2.4 million company",
+        "look": "Which single line would you show the owner first?"
+       },
+       {
+        "name": "George Mason University, business memos",
+        "look": "Notice the main rule: put the main point first.",
+        "url": "https://writingcenter.gmu.edu/guides/writing-business-memos"
+       }
+      ],
+      "do": "Case: the KES 2.4 million company supplies supermarkets that pay after 90 days. The owner wants to celebrate and pay a KES 1 million dividend. Work out what cash would look like.",
+      "check": [
+       {
+        "kind": "Scenario",
+        "q": "Should the owner pay the dividend? Advise them.",
+        "points": [
+         "I congratulated the growth and named the problem.",
+         "I said operations used KES 0.4 million.",
+         "I showed that the dividend would need money the business does not generate.",
+         "I offered a condition or a date for paying it later."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "Give three ways to improve cash within 60 days, best first.",
+        "points": [
+         "One speeds up collection from customers.",
+         "One reduces inventory or slows purchases.",
+         "One agrees better terms with suppliers.",
+         "I named a cost or risk for each."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "A bank asks why it should lend to a company with negative operating cash flow. What is the honest case?",
+        "points": [
+         "Growth ties up money in receivables.",
+         "The customers are large and likely to pay.",
+         "I offered evidence, such as a list of unpaid invoices by age.",
+         "I did not hide the weakness."
+        ]
+       }
+      ]
+     }
+    ],
+    "write": [
+     {
+      "kind": "Memo",
+      "title": "Why we are profitable and short of cash",
+      "reader": "The owner of the supermarket supplier",
+      "brief": "Explain the problem and recommend what to do about the dividend.",
+      "outline": [
+       "Your advice in the first two sentences",
+       "Profit to cash, in five lines",
+       "Why it happened",
+       "Three actions, with owners and dates",
+       "When a dividend becomes safe"
+      ],
+      "words": "350 to 450 words",
+      "checklist": [
+       "The advice comes first.",
+       "The five lines add up to minus KES 0.4 million.",
+       "I avoid jargon or explain it.",
+       "Each action has a person and a date."
+      ]
+     },
+     {
+      "kind": "Essay",
+      "title": "Profit is an opinion, cash is a fact. How far do you agree?",
+      "reader": "First-year finance students",
+      "brief": "Take a clear position. Use the supplier case and one real figure from Safaricom’s report.",
+      "outline": [
+       "Your answer in one sentence",
+       "Where profit depends on judgement",
+       "Where cash can mislead too",
+       "The best objection, and your reply",
+       "What a careful reader should check"
+      ],
+      "words": "700 to 900 words",
+      "checklist": [
+       "I do not just repeat the saying.",
+       "I give an example of misleading cash.",
+       "My Safaricom figure has a page number.",
+       "I answer an objection."
+      ]
+     },
+     {
+      "kind": "Short paper",
+      "title": "Where Safaricom’s cash came from and where it went",
+      "reader": "An investment club",
+      "brief": "Analyse one year of cash flows. Describe what happened and do not recommend buying or selling.",
+      "outline": [
+       "The question and a two-line answer",
+       "The company in three sentences",
+       "Operating, investing and financing cash, with a chart",
+       "What explains the gap between profit and cash",
+       "Two questions you would ask management",
+       "Limits and sources"
+      ],
+      "words": "1,200 to 1,500 words",
+      "checklist": [
+       "Every figure has a page number.",
+       "Group and company figures are not mixed.",
+       "The chart matches the text.",
+       "I separate facts from my interpretation.",
+       "I name what one year cannot show."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "better-prompts",
+   "stream": "independent",
+   "subject": "Technology and AI",
+   "title": "Prompts that work every time",
+   "goal": "Write a prompt someone else could reuse and get the same quality.",
+   "steps": [
+    {
+     "title": "Say exactly what you want",
+     "text": "Do not make the model guess. Start with an action, then name the audience, the limits and the shape of the answer. \"Write about budgeting\" is weak. \"Write a 100-word budgeting tip for first-year students, with one shilling example\" is strong.",
+     "task": "Rewrite one prompt you used this week."
+    },
+    {
+     "title": "Explain why, and show an example",
+     "text": "A reason helps the model make better choices. \"Keep it short because people read it on a phone\" beats \"Be short\". One good example shows format and tone. Add more only if you need them.",
+     "task": "Add one reason and one example to your prompt."
+    },
+    {
+     "title": "Let it say it does not know",
+     "text": "Tell the model to say when the information is not enough, and not to guess. This reduces made-up answers. It does not remove them, so you still check facts at the source.",
+     "task": "Ask a question your document cannot answer. See if the model admits it."
+    }
+   ],
+   "learn": [
+    {
+     "tool": "Anthropic, best practices for prompt engineering",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Read the guide and note three changes you will make.",
+     "url": "https://claude.com/blog/best-practices-for-prompt-engineering",
+     "way": "Read"
+    },
+    {
+     "tool": "Hands-on",
+     "where": "Desk",
+     "min": 10,
+     "do": "Run your old prompt and your new one three times each. Compare how much the answers vary.",
+     "way": "Practise"
+    },
+    {
+     "tool": "Another AI",
+     "where": "Desk",
+     "min": 5,
+     "do": "Give the same prompt to a second AI tool. Where they disagree, find an original source.",
+     "way": "AI"
+    },
+    {
+     "tool": "Claude",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Have your prompt marked.",
+     "prompt": "I will paste a prompt I wrote. Do not answer it. Score it out of 10 on clarity, context, limits, example and output format. Name the one change that would help most, and let me rewrite it before you show your version.",
+     "way": "AI"
+    },
+    {
+     "way": "Course",
+     "tool": "Anthropic Academy",
+     "where": "Desk",
+     "min": 30,
+     "do": "Start AI Fluency: Framework and Foundations. It is free, takes a few hours in total and gives a certificate.",
+     "url": "https://anthropic.skilljar.com/"
+    },
+    {
+     "way": "Practise",
+     "tool": "Anthropic’s prompt tutorial",
+     "where": "Desk",
+     "min": 30,
+     "do": "Work through chapter 1. Its exercises need an API key, which may cost a little, so you can paste them into Claude instead.",
+     "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial"
+    },
+    {
+     "way": "Build",
+     "tool": "Your prompt library",
+     "where": "Desk",
+     "min": 15,
+     "do": "Save your three best prompts in one document, with a line on when to use each."
+    },
+    {
+     "way": "Teach",
+     "tool": "A classmate",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Fix one of their prompts together. Let them say what changed and why it helped."
+    },
+    {
+     "way": "Observe",
+     "tool": "Your own history",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Read back five of your old prompts. Mark what was missing: context, format, example or purpose."
+    }
+   ],
+   "facts": [
+    "Be explicit. Do not assume the model will infer what you want.",
+    "Start with a direct action.",
+    "Explaining why something matters helps the model target its response.",
+    "Specific prompts include limits, audience and the structure of the output.",
+    "One example can show format or style. Start with one and add more only if needed.",
+    "Telling the model it may say when information is insufficient reduces made-up answers.",
+    "Say what to do rather than only what not to do.",
+    "Heavy role-play instructions are often unnecessary with modern models."
+   ],
+   "sources": [
+    {
+     "name": "Anthropic, best practices for prompt engineering",
+     "url": "https://claude.com/blog/best-practices-for-prompt-engineering"
+    }
+   ],
+   "questions": [
+    {
+     "level": "Recall",
+     "step": 1,
+     "q": "What should a clear prompt do first?",
+     "options": [
+      "State the action you want",
+      "Greet the model politely",
+      "List everything to avoid",
+      "Give your life story"
+     ],
+     "answer": 0,
+     "why": "A direct action tells the model what the task is."
+    },
+    {
+     "level": "Understand",
+     "step": 2,
+     "q": "Why is \"Keep it short because people read it on a phone\" better than \"Be short\"?",
+     "options": [
+      "The reason helps the model make other good choices too",
+      "Longer prompts always work better",
+      "It mentions a phone",
+      "The model obeys only polite requests"
+     ],
+     "answer": 0,
+     "why": "Knowing the reason, it can also use short paragraphs and put the main point first."
+    },
+    {
+     "level": "Apply",
+     "step": 1,
+     "q": "Which prompt will give the most consistent result?",
+     "options": [
+      "Summarise this report for a bank director in five bullets, each under 20 words, with the page number",
+      "Summarise this report well",
+      "Tell me about this report",
+      "You are a genius. Amaze me with this report"
+     ],
+     "answer": 0,
+     "why": "It names the audience, length, format and evidence. The others leave the model to guess."
+    },
+    {
+     "level": "Apply",
+     "step": 3,
+     "q": "You want an answer only from a file you attached. What do you add?",
+     "options": [
+      "If the file does not say, tell me so and do not guess",
+      "Be 100% accurate",
+      "Never make a mistake",
+      "Answer very confidently"
+     ],
+     "answer": 0,
+     "why": "Permission to say \"not in the file\" gives the model a safe alternative to inventing an answer."
+    },
+    {
+     "level": "Scenario",
+     "step": 3,
+     "q": "An AI gives you a market figure with a source name but no link. Your client meeting is in an hour. What do you do?",
+     "options": [
+      "Find the original source, or leave the figure out",
+      "Use it: it named a source",
+      "Ask the same AI if it is sure, then use it",
+      "Round it so that it looks like an estimate"
+     ],
+     "answer": 0,
+     "why": "A named source can still be made up. Asking again does not check it. Your name is on the advice."
+    },
+    {
+     "level": "Scenario",
+     "step": 2,
+     "q": "A teammate gets poor results from your prompt. They write reports for farmers, and yours was made for bankers. What is the best fix?",
+     "options": [
+      "Change the audience, reason and example to suit farmers",
+      "Tell them to run it more times",
+      "Make the prompt twice as long",
+      "Add \"act as an expert\" at the top"
+     ],
+     "answer": 0,
+     "why": "The prompt was specific to a different reader. Better context fixes that, and repeating it does not."
+    }
+   ],
+   "day": "2027-01-07",
+   "deep": {
+    "question": "How do you prove that a prompt works, instead of hoping it does?",
+    "blocks": [
+     {
+      "title": "Know what good looks like",
+      "aim": "Turn “a good answer” into something you can check.",
+      "read": [
+       {
+        "name": "Claude docs, define success criteria",
+        "look": "Find the four qualities of a useful success criterion. Write an example of each for your own task.",
+        "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests"
+       },
+       {
+        "name": "Claude docs, prompt engineering overview",
+        "look": "Which three things should exist before you start improving a prompt?",
+        "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview"
+       }
+      ],
+      "do": "Choose one task you repeat, such as summarising lecture notes. Write three success criteria for it before you write any prompt.",
+      "check": [
+       {
+        "kind": "Recall",
+        "q": "What makes a success criterion useful?",
+        "points": [
+         "Specific.",
+         "Measurable.",
+         "Achievable.",
+         "Relevant to the purpose."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "Improve this criterion: “The summary should be good.”",
+        "points": [
+         "Mine can be checked by someone else.",
+         "It includes a number or a clear yes or no.",
+         "It fits what the reader needs."
+        ]
+       },
+       {
+        "kind": "Recall",
+        "q": "What should you have before prompt engineering?",
+        "points": [
+         "Clear success criteria.",
+         "A way to test against them.",
+         "A first draft prompt."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Improve one prompt on purpose",
+      "aim": "Change one thing at a time and see what it does.",
+      "read": [
+       {
+        "name": "Anthropic, best practices for prompt engineering",
+        "look": "Choose three techniques. Predict what each will fix in your draft before you try it.",
+        "url": "https://claude.com/blog/best-practices-for-prompt-engineering"
+       },
+       {
+        "name": "Anthropic’s prompt tutorial",
+        "look": "Work through chapters 1 and 2. Paste the exercises into Claude if you have no API key.",
+        "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial"
+       }
+      ],
+      "do": "Write version 1 of your prompt. Make versions 2, 3 and 4, changing one thing each time: context, output format, then one example. Save all four with their outputs.",
+      "check": [
+       {
+        "kind": "Apply",
+        "q": "Which change helped most, and how do you know?",
+        "points": [
+         "I compared outputs on the same input.",
+         "I judged them with my success criteria.",
+         "I can name one change that made no difference."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "Why does it help to say why you want something?",
+        "points": [
+         "It lets the model aim at the purpose.",
+         "It helps with cases my rules did not cover.",
+         "I gave an example."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "Write the sentence you would add so that the model admits what it does not know.",
+        "points": [
+         "It gives clear permission to say information is missing.",
+         "It says what to do instead of guessing."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Build a small test set",
+      "aim": "Test a prompt on hard cases, not only easy ones.",
+      "read": [
+       {
+        "name": "Claude docs, example tests",
+        "look": "Read the design principles and the edge cases. Which edge cases could happen in your task?",
+        "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests"
+       },
+       {
+        "name": "Your four prompt versions",
+        "look": "Which version do you believe in most? Try to break that one."
+       }
+      ],
+      "do": "Write eight test inputs: four normal, two messy, one with missing information and one that tries to pull the model off topic. Score versions 1 and 4 on all eight in a table.",
+      "check": [
+       {
+        "kind": "Recall",
+        "q": "List three kinds of edge case worth testing.",
+        "points": [
+         "Missing or irrelevant input.",
+         "Input that is far too long.",
+         "Unclear cases where people would disagree.",
+         "Harmful or off-topic input."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "What did your table show?",
+        "points": [
+         "I gave a score out of eight for both versions.",
+         "I found at least one failure.",
+         "I can say which criterion it broke."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "Why is one impressive output not proof?",
+        "points": [
+         "Outputs vary from run to run.",
+         "One input does not show the hard cases.",
+         "I chose it because it looked good."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Ship it responsibly",
+      "aim": "Decide whether a prompt is safe for someone else to rely on.",
+      "read": [
+       {
+        "name": "Your test table",
+        "look": "Which failure would hurt a real person, not just look untidy?"
+       },
+       {
+        "name": "Anthropic Academy, AI Fluency",
+        "look": "Open the first lesson. Look for what stays the person’s responsibility.",
+        "url": "https://anthropic.skilljar.com/"
+       }
+      ],
+      "do": "Case: a small lender wants your prompt to summarise loan applications for its officers. In testing it is right on 46 of 50. In two of the four errors it invented an income figure.",
+      "check": [
+       {
+        "kind": "Scenario",
+        "q": "Do you launch it? State your decision and conditions.",
+        "points": [
+         "I said 92% hides the worst errors.",
+         "I treated invented income as serious.",
+         "I kept a person checking income against the document.",
+         "I set a result it must reach before launch."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "Rewrite one instruction to reduce invented figures, and say how you would test it.",
+        "points": [
+         "It asks for figures to be quoted from the document.",
+         "It says to write “not stated” when missing.",
+         "My test includes applications with no income listed."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "The manager wants to paste in full names and ID numbers. What do you say?",
+        "points": [
+         "I recommended removing details the task does not need.",
+         "I suggested asking what customers agreed to.",
+         "I suggested checking the rules before using real records.",
+         "I offered a workable alternative, such as reference numbers."
+        ]
+       }
+      ]
+     }
+    ],
+    "write": [
+     {
+      "kind": "Memo",
+      "title": "Should we use this prompt with real customers?",
+      "reader": "The manager of the small lender",
+      "brief": "Recommend launch, limited trial or stop, using the 46 out of 50 result.",
+      "outline": [
+       "Your recommendation",
+       "What the test showed, including the worst errors",
+       "The safeguards you require",
+       "The result that would allow a full launch"
+      ],
+      "words": "300 to 400 words",
+      "checklist": [
+       "The recommendation comes first.",
+       "I report 46 of 50 and explain the four errors.",
+       "A named role checks the figures.",
+       "Customer privacy is covered."
+      ]
+     },
+     {
+      "kind": "Essay",
+      "title": "Will good prompting still matter when models get better?",
+      "reader": "Students choosing which skills to build",
+      "brief": "Argue one side with examples from your own versions and tests.",
+      "outline": [
+       "Your position",
+       "What better models make easier",
+       "What they cannot decide for you",
+       "The best objection, and your reply",
+       "The skill you would build first"
+      ],
+      "words": "700 to 900 words",
+      "checklist": [
+       "My position is clear by the second paragraph.",
+       "I use my own test evidence.",
+       "I use at least one source.",
+       "I answer an objection fairly."
+      ]
+     },
+     {
+      "kind": "Short paper",
+      "title": "Testing four versions of one prompt",
+      "reader": "Someone who must repeat your experiment",
+      "brief": "Report your experiment so that another person could run it again.",
+      "outline": [
+       "Task and success criteria",
+       "The four prompts, in full",
+       "The eight test inputs and why you chose them",
+       "Results table",
+       "What worked, what did not and why",
+       "Limits and next steps"
+      ],
+      "words": "1,200 to 1,500 words",
+      "checklist": [
+       "All prompts are included in full.",
+       "The scoring rule is stated.",
+       "Failures are shown, not hidden.",
+       "I do not claim more than eight tests can show.",
+       "Sources are linked."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "averages",
+   "stream": "academic",
+   "subject": "Statistics",
+   "title": "When an average misleads",
+   "goal": "Choose the right average for a set of data and explain why the other one would mislead.",
+   "steps": [
+    {
+     "title": "Mean and median",
+     "text": "The mean is the total divided by the number of values. The median is the middle value when they are in order. With an even number of values, it is halfway between the two in the middle.",
+     "task": "Find both for 20, 25, 30, 35 and 40."
+    },
+    {
+     "title": "What an extreme value does",
+     "text": "Change 40 to 190. The mean jumps from 30 to 60, but the median stays at 30. The mean uses the size of every value. The median uses only the order.",
+     "task": "Write five incomes where the mean is higher than what four of the people earn."
+    },
+    {
+     "title": "Reading the shape",
+     "text": "When a few high values stretch the data to the right, the mean is often above the median. When a few low values stretch it to the left, the mean is often below. In perfectly symmetrical data, they are equal.",
+     "task": "Find one \"average\" in the news. Ask which average it is and what it could hide."
+    }
+   ],
+   "learn": [
+    {
+     "tool": "OpenStax, Introductory Statistics 2e, section 2.5",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Read section 2.5 for the averages, then section 2.6 for the shapes.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+     "way": "Read"
+    },
+    {
+     "tool": "Hands-on",
+     "where": "Desk",
+     "min": 10,
+     "do": "In Excel, use AVERAGE and MEDIAN on ten numbers. Change the largest and watch which one moves.",
+     "way": "Practise"
+    },
+    {
+     "tool": "Claude",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Paste this prompt and defend your choice each time.",
+     "prompt": "Give me one small real-life data set at a time, such as rents, incomes or delivery times. I will choose the mean or the median and say why. Challenge my reason, then tell me if I was right. Do five.",
+     "way": "AI"
+    },
+    {
+     "tool": "Report",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Look through the 2024 FinAccess survey page. Pick one figure and write what an average would hide about it.",
+     "url": "https://www.fsdkenya.org/blogs-publications/2024-finaccess-household-survey-key-insights-into-kenyas-financial-landscape/",
+     "way": "Real data"
+    },
+    {
+     "way": "Practise",
+     "tool": "Lumen slider exercise",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Move the slider to add and remove data points. Predict which average moves before you look.",
+     "url": "https://courses.lumenlearning.com/wm-concepts-statistics/?p=87"
+    },
+    {
+     "way": "Real data",
+     "tool": "Kenyan pay bands",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Read the 2025 earnings bands from the national statistics office. Say what a single average salary would hide.",
+     "url": "https://allafrica.com/stories/202612020118.html"
+    },
+    {
+     "way": "Build",
+     "tool": "Two charts",
+     "where": "Desk",
+     "min": 20,
+     "do": "Chart the same ten numbers with and without one extreme value. Write one honest headline for each."
+    },
+    {
+     "way": "Observe",
+     "tool": "Collect your own data",
+     "where": "Anywhere",
+     "min": 15,
+     "do": "Ask ten people how long they travelled today. Find the mean and median, and choose which to report."
+    },
+    {
+     "way": "Teach",
+     "tool": "A friend",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Explain why “average income” can mislead, using five made-up salaries."
+    },
+    {
+     "way": "Listen",
+     "tool": "Your own recording",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Read the three steps aloud into your phone. Play them back while walking, pausing to answer first."
+    }
+   ],
+   "facts": [
+    "The mean is the sum of the values divided by how many there are.",
+    "The median is the middle value of ordered data. With an even count it is the average of the two middle values.",
+    "The mode is the most frequent value and there can be more than one.",
+    "The median is generally the better measure of the centre when there are extreme values, because it does not depend on their exact size.",
+    "In right-skewed data the mean is often greater than the median. In left-skewed data it is often less.",
+    "In perfectly symmetrical data the mean and median are the same.",
+    "Use the mean as a measure of centre only when the distribution is reasonably symmetric with a central peak."
+   ],
+   "sources": [
+    {
+     "name": "OpenStax, Introductory Statistics 2e, section 2.5",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"
+    },
+    {
+     "name": "OpenStax, Introductory Statistics, section 2.6",
+     "url": "https://openstax.org/books/introductory-statistics/pages/2-6-skewness-and-the-mean-median-and-mode"
+    },
+    {
+     "name": "Lumen Learning, mean and median",
+     "url": "https://courses.lumenlearning.com/wm-concepts-statistics/?p=87"
+    }
+   ],
+   "questions": [
+    {
+     "level": "Recall",
+     "step": 1,
+     "q": "What is the median of 4, 9, 1, 7 and 5?",
+     "options": [
+      "5",
+      "1",
+      "5.2",
+      "7"
+     ],
+     "answer": 0,
+     "why": "In order they are 1, 4, 5, 7, 9, so the middle is 5. The mean is 5.2."
+    },
+    {
+     "level": "Apply",
+     "step": 2,
+     "q": "Monthly incomes are KES 20,000, 25,000, 30,000, 35,000 and 190,000. What are the mean and median?",
+     "options": [
+      "Mean 60,000 and median 30,000",
+      "Mean 30,000 and median 60,000",
+      "Mean 60,000 and median 35,000",
+      "Mean 50,000 and median 30,000"
+     ],
+     "answer": 0,
+     "why": "The total is 300,000, divided by 5 is 60,000. The middle value is 30,000."
+    },
+    {
+     "level": "Understand",
+     "step": 2,
+     "q": "Why did the median not move when the top income became extreme?",
+     "options": [
+      "It depends on order, not on the size of the largest value",
+      "It ignores half of the data",
+      "It is always lower than the mean",
+      "It rounds large values down"
+     ],
+     "answer": 0,
+     "why": "The top person is still in top place, however much they earn."
+    },
+    {
+     "level": "Understand",
+     "step": 3,
+     "q": "Most loans are small, but a few are very large. How will the mean and median usually compare?",
+     "options": [
+      "The mean is above the median",
+      "The mean is below the median",
+      "They are equal",
+      "The median cannot be found"
+     ],
+     "answer": 0,
+     "why": "A few large values stretch the data to the right and pull the mean up."
+    },
+    {
+     "level": "Scenario",
+     "step": 2,
+     "q": "You are pricing an app for boda boda riders. A report says average daily income is KES 1,900, but a few fleet owners are included. What do you ask for first?",
+     "options": [
+      "The median, and the figures without fleet owners",
+      "The mode, because it is always safest",
+      "A larger average from another report",
+      "Nothing: price it on KES 1,900"
+     ],
+     "answer": 0,
+     "why": "Fleet owners could lift the mean well above what a typical rider earns. The price must fit typical users."
+    },
+    {
+     "level": "Scenario",
+     "step": 3,
+     "q": "A founder says: \"Our average customer saves KES 5,000 a month.\" Which reply shows the best judgement?",
+     "options": [
+      "What does the middle customer save, and how spread out are the results?",
+      "That is good, so let us publish it",
+      "Averages are always wrong",
+      "Can you round it up to 10,000?"
+     ],
+     "answer": 0,
+     "why": "One question tests whether a few big savers create the result, without rejecting useful data."
+    }
+   ],
+   "day": "2027-01-08",
+   "deep": {
+    "question": "When does an average tell the truth, and when does it hide the story?",
+    "blocks": [
+     {
+      "title": "Centre and shape",
+      "aim": "Predict how the mean and median move before you calculate.",
+      "read": [
+       {
+        "name": "OpenStax Statistics, section 2.5",
+        "look": "Study the town of 50 people. Work out both averages before you read the answer.",
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"
+       },
+       {
+        "name": "OpenStax Statistics, section 2.6",
+        "look": "Sketch the three shapes and mark mean and median on each.",
+        "url": "https://openstax.org/books/introductory-statistics/pages/2-6-skewness-and-the-mean-median-and-mode"
+       }
+      ],
+      "do": "Make a list of ten daily spending amounts, real or invented. Find the mean and median. Add one very large day and find them again.",
+      "check": [
+       {
+        "kind": "Work it out",
+        "q": "In a town of 50, one person earns 5,000,000 and 49 earn 30,000 each. Find the mean and the median.",
+        "points": [
+         "The mean is 129,400.",
+         "The median is 30,000.",
+         "I said the median describes a typical person better."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "Why does one extreme value move the mean but barely touch the median?",
+        "points": [
+         "The mean uses every value’s size.",
+         "The median uses only the order.",
+         "I gave an example."
+        ]
+       },
+       {
+        "kind": "Recall",
+        "q": "In right-skewed data, which is often larger, and what does the graph look like?",
+        "points": [
+         "The mean is often larger.",
+         "The long tail points right.",
+         "I said “often”, because there are exceptions."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Spread and outliers",
+      "aim": "Describe how different people are, not only the middle.",
+      "read": [
+       {
+        "name": "OpenStax Statistics, section 2.4",
+        "look": "Compare the day class and evening class. Which has the more spread-out middle half?",
+        "url": "https://openstax.org/books/introductory-statistics/pages/2-4-box-plots"
+       },
+       {
+        "name": "LibreTexts, measures of spread",
+        "look": "Follow the example that compares John and Ali. Why is a raw score not enough?",
+        "url": "https://math.libretexts.org/Courses/Mission_College/Math_10%3A_Elementary_Statistics_(Sklar)/02%3A_Descriptive_Statistics/2.07%3A_Measures_of_the_Spread_of_the_Data"
+       }
+      ],
+      "do": "Draw a box plot of your ten spending days by hand. Test for outliers with 1.5 × the interquartile range.",
+      "check": [
+       {
+        "kind": "Work it out",
+        "q": "The first quartile is 56 and the third is 82.5. Find the interquartile range and the two outlier limits.",
+        "points": [
+         "The range is 26.5.",
+         "The lower limit is 16.25.",
+         "The upper limit is 122.25."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "What does a standard deviation of zero mean, and can it be negative?",
+        "points": [
+         "Every value is the same.",
+         "It can never be negative.",
+         "It measures distance from the mean."
+        ]
+       },
+       {
+        "kind": "Recall",
+        "q": "Name the five numbers in a box plot.",
+        "points": [
+         "Minimum and maximum.",
+         "First and third quartiles.",
+         "Median."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Interrogate Kenyan data",
+      "aim": "Question a published figure the way an analyst would.",
+      "read": [
+       {
+        "name": "allAfrica, 2025 earnings bands",
+        "look": "The article gives counts for only three pay bands. Which bands are missing, and what does that stop you from saying?",
+        "url": "https://allafrica.com/stories/202612020118.html"
+       },
+       {
+        "name": "FSD Kenya, FinAccess 2024",
+        "look": "Pick one national percentage. Which groups could look very different underneath it?",
+        "url": "https://www.fsdkenya.org/blogs-publications/2024-finaccess-household-survey-key-insights-into-kenyas-financial-landscape/"
+       }
+      ],
+      "do": "Put the three bands and their 2024 and 2025 counts in Excel. Work out the change in each. Then list the bands you would still need before naming a median.",
+      "check": [
+       {
+        "kind": "Explain",
+        "q": "Can you find the median pay from this article? Explain.",
+        "points": [
+         "No, because some bands have no counts.",
+         "I would need every band, so I could count up to the middle person.",
+         "Even then I would get a band, not an exact salary."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "Who might be missing from these figures, and which way could that push the picture?",
+        "points": [
+         "I named a group, such as informal workers.",
+         "I noticed the article does not define who is covered.",
+         "I explained the likely direction and said it is a judgement."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "Write one honest sentence that uses a FinAccess figure.",
+        "points": [
+         "It names the year and source.",
+         "It says who the figure describes.",
+         "It does not claim a cause."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Decide with the right number",
+      "aim": "Choose the measure that fits the decision.",
+      "read": [
+       {
+        "name": "Your box plot and pay band notes",
+        "look": "Which number would mislead a manager most?"
+       },
+       {
+        "name": "Lumen, mean and median exercise",
+        "look": "Try to make the mean and median as far apart as you can. What did you have to do?",
+        "url": "https://courses.lumenlearning.com/wm-concepts-statistics/?p=87"
+       }
+      ],
+      "do": "Case: a savings app reports “average savings of KES 9,000 a month”. The amounts for ten users are 500, 500, 800, 1,000, 1,200, 1,500, 2,000, 2,500, 5,000 and 75,000.",
+      "check": [
+       {
+        "kind": "Work it out",
+        "q": "Check the claim and find the median.",
+        "points": [
+         "The total is 90,000, so the mean is 9,000. The claim is accurate.",
+         "The median is 1,350.",
+         "I said nine of ten users save less than the average."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "The team wants to set a default target of KES 9,000. What do you advise?",
+        "points": [
+         "I advised against it.",
+         "I suggested a target near the median or based on each user’s history.",
+         "I explained how it would feel to most users.",
+         "I proposed a small test."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "An investor asks for “the average”. What do you send, and why?",
+        "points": [
+         "I give both the mean and the median.",
+         "I add the spread or the number of users.",
+         "I explain the one large saver.",
+         "I do not hide or delete them without saying so."
+        ]
+       }
+      ]
+     }
+    ],
+    "write": [
+     {
+      "kind": "Memo",
+      "title": "Our average savings figure is true and misleading",
+      "reader": "The savings app’s product lead",
+      "brief": "Recommend which number to report and which default target to use.",
+      "outline": [
+       "Your recommendation",
+       "The mean, median and what separates them",
+       "What happens if we use the wrong one",
+       "What to change this week"
+      ],
+      "words": "300 to 400 words",
+      "checklist": [
+       "The recommendation comes first.",
+       "Both figures are correct: 9,000 and 1,350.",
+       "I explain why without jargon.",
+       "I say ten users is a small sample."
+      ]
+     },
+     {
+      "kind": "Essay",
+      "title": "Should newspapers stop reporting average income?",
+      "reader": "A general newspaper reader",
+      "brief": "Take a position and use the Kenyan pay bands as evidence.",
+      "outline": [
+       "Your position",
+       "What the average does well",
+       "What it hides, with figures",
+       "The best objection, and your reply",
+       "What a better headline would say"
+      ],
+      "words": "700 to 900 words",
+      "checklist": [
+       "My position is arguable.",
+       "The pay figures are quoted correctly with the year.",
+       "I say who is left out of the data.",
+       "I write an example headline."
+      ]
+     },
+     {
+      "kind": "Short paper",
+      "title": "What three reported pay bands can and cannot tell us",
+      "reader": "A policy analyst",
+      "brief": "Describe the reported figures carefully and say what is missing. Do not explain causes that the data cannot show. For full tables, look for the 2026 Statistical Abstract that the article cites.",
+      "outline": [
+       "Question and short answer",
+       "Data: source, year, coverage",
+       "Method: how you compared the bands",
+       "Results: a table and a chart",
+       "What the average would hide",
+       "Limits and sources"
+      ],
+      "words": "1,200 to 1,500 words",
+      "checklist": [
+       "I do not name a median unless I found every band.",
+       "Coverage is explained, or I say it is unclear.",
+       "I do not claim causes.",
+       "The chart has clear labels.",
+       "Sources are linked."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "issue-trees",
+   "stream": "independent",
+   "subject": "Business",
+   "title": "Breaking a problem into parts",
+   "goal": "Turn a vague business problem into a clear tree and choose where to look first.",
+   "steps": [
+    {
+     "title": "Why draw a tree",
+     "text": "An issue tree breaks one big question into smaller ones you can answer. It helps you find the root cause and not the first thing you noticed.",
+     "task": "Write one real problem as a single question."
+    },
+    {
+     "title": "No overlaps, no gaps",
+     "text": "Parts should not overlap, and together they should cover the whole problem. Consultants call this MECE. Profit = revenue − costs works well: nothing is counted twice and nothing is missing.",
+     "task": "Split revenue into price × number sold. Split costs into fixed and variable."
+    },
+    {
+     "title": "Go where it matters",
+     "text": "Do not explore every branch equally. Make the top level complete, then follow the few branches most likely to explain the problem. Check numbers before you suggest a fix.",
+     "task": "Draw a tree for: why are this kiosk’s profits falling? Mark the first two branches you would check."
+    }
+   ],
+   "learn": [
+    {
+     "tool": "IGotAnOffer, issue trees",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Read the definition, the two rules and the profit example. Skip the paid coaching offers.",
+     "url": "https://igotanoffer.com/blogs/mckinsey-case-interview-blog/issue-tree",
+     "way": "Read"
+    },
+    {
+     "tool": "Hands-on",
+     "where": "Desk",
+     "min": 10,
+     "do": "Draw the kiosk tree on one page. Photograph it and add it to your notes.",
+     "way": "Practise"
+    },
+    {
+     "tool": "Claude",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Get your tree criticised.",
+     "prompt": "Give me one short business problem from Kenya. I will type an issue tree as an indented list. Check it for overlaps, gaps and branches that do not matter, and ask me which branch I would test first. Do not show me your own tree until I have tried twice.",
+     "way": "AI"
+    },
+    {
+     "tool": "Mentor",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Ask someone who runs a business: \"When profits dipped, what did you check first, and were you right?\"",
+     "way": "Talk"
+    },
+    {
+     "way": "Listen",
+     "tool": "The McKinsey Podcast",
+     "where": "Anywhere",
+     "min": 30,
+     "do": "Hear or read Charles Conn on the seven steps. Focus on logic trees and on choosing what matters.",
+     "url": "https://www.mckinsey.com/business-functions/strategy-and-corporate-finance/our-insights/how-to-master-the-seven-step-problem-solving-process"
+    },
+    {
+     "way": "Practise",
+     "tool": "Two different cuts",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Split the same problem in two ways, for example by customer and by product. Decide which one helps you act."
+    },
+    {
+     "way": "Build",
+     "tool": "A tree for your own project",
+     "where": "Desk",
+     "min": 20,
+     "do": "Draw a tree for a real problem in your venture. Mark the one branch that is both big and changeable."
+    },
+    {
+     "way": "Real data",
+     "tool": "A news story",
+     "where": "Anywhere",
+     "min": 15,
+     "do": "Take one Kenyan business story on falling profits. Place each reason given on a revenue and cost tree."
+    },
+    {
+     "way": "Teach",
+     "tool": "A study group",
+     "where": "Anywhere",
+     "min": 15,
+     "do": "Let each person draw a tree for the same problem, then compare gaps and overlaps."
+    },
+    {
+     "way": "Observe",
+     "tool": "A queue or a delay",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Next time something runs late, list the causes in groups that do not overlap."
+    }
+   ],
+   "facts": [
+    "An issue tree breaks a large, complex question into smaller, manageable ones, usually to find the root cause.",
+    "MECE means mutually exclusive and collectively exhaustive: no overlaps and no gaps.",
+    "Profit splits into revenue and costs.",
+    "Revenue splits into price × number of units. Costs split into fixed and variable.",
+    "The top level should be MECE. Lower branches can leave out minor items.",
+    "The 80/20 rule means focusing on the branches that matter most.",
+    "When choosing a branch, ask how much it matters to the outcome and how much you can change it. Work on branches that are both."
+   ],
+   "sources": [
+    {
+     "name": "IGotAnOffer, issue trees",
+     "url": "https://igotanoffer.com/blogs/mckinsey-case-interview-blog/issue-tree"
+    },
+    {
+     "name": "The McKinsey Podcast, seven-step problem solving",
+     "url": "https://www.mckinsey.com/business-functions/strategy-and-corporate-finance/our-insights/how-to-master-the-seven-step-problem-solving-process"
+    }
+   ],
+   "questions": [
+    {
+     "level": "Recall",
+     "step": 2,
+     "q": "What does MECE mean?",
+     "options": [
+      "No overlaps and no gaps",
+      "Most efficient, cheapest effort",
+      "Main evidence, clear explanation",
+      "Many experts check everything"
+     ],
+     "answer": 0,
+     "why": "It stands for mutually exclusive, collectively exhaustive."
+    },
+    {
+     "level": "Understand",
+     "step": 2,
+     "q": "Which split of a shop’s customers has no overlap and no gap?",
+     "options": [
+      "New customers and returning customers",
+      "Young customers and women",
+      "Customers who pay cash and customers from Westlands",
+      "Loyal customers and big spenders"
+     ],
+     "answer": 0,
+     "why": "Everyone is new or returning, and nobody is both. In the others, one person can be in both groups, or in neither."
+    },
+    {
+     "level": "Apply",
+     "step": 2,
+     "q": "Sales fell from 1,000 to 900 loaves, and the price rose from KES 60 to KES 65. What happened to revenue?",
+     "options": [
+      "It fell by KES 1,500",
+      "It rose by KES 4,500",
+      "It fell by KES 6,000",
+      "It did not change"
+     ],
+     "answer": 0,
+     "why": "1,000 × 60 = 60,000. 900 × 65 = 58,500. Always check price and volume together."
+    },
+    {
+     "level": "Apply",
+     "step": 3,
+     "q": "Revenue is steady, but profit has fallen. Which branch do you open first?",
+     "options": [
+      "Costs: fixed and variable",
+      "Price",
+      "Number of customers",
+      "Advertising ideas"
+     ],
+     "answer": 0,
+     "why": "If revenue has not changed, the cause must be on the cost side. The tree saves you from checking everything."
+    },
+    {
+     "level": "Scenario",
+     "step": 3,
+     "q": "A kiosk owner blames a new competitor for falling profit. Customer numbers are flat, but the wholesale price of milk and flour rose 20%. What do you tell them?",
+     "options": [
+      "The likelier cause is rising costs, so check prices and margins on those items first",
+      "Copy the competitor’s prices today",
+      "Spend on posters to win customers back",
+      "Close the kiosk until prices fall"
+     ],
+     "answer": 0,
+     "why": "Flat customer numbers weaken the competitor story. The evidence points to variable costs."
+    },
+    {
+     "level": "Scenario",
+     "step": 3,
+     "q": "You have 24 hours to advise a director. Your tree has 14 branches. What do you do?",
+     "options": [
+      "Test the two or three branches most likely to explain most of the problem",
+      "Give each branch an equal share of the time",
+      "Present all 14 without a view",
+      "Pick the easiest one to research"
+     ],
+     "answer": 0,
+     "why": "A complete top level protects you from gaps. After that, time goes where it could change the decision."
+    }
+   ],
+   "day": "2027-01-09",
+   "deep": {
+    "question": "How do you turn a vague problem into the few questions worth answering?",
+    "blocks": [
+     {
+      "title": "Build a clean tree",
+      "aim": "Break one question into parts with no overlaps and no gaps.",
+      "read": [
+       {
+        "name": "IGotAnOffer, issue trees",
+        "look": "Copy the profit tree. Test each level: does anything overlap, and is anything missing?",
+        "url": "https://igotanoffer.com/blogs/mckinsey-case-interview-blog/issue-tree"
+       },
+       {
+        "name": "UK government guide, using issue trees",
+        "look": "Find the three rules. Notice that the last branches should be simple yes or no questions.",
+        "url": "https://assets.publishing.service.gov.uk/media/5a816cd1e5274a2e8ab53eb1/Issue_Trees.pdf"
+       }
+      ],
+      "do": "Draw a tree for “How could I raise my income by KES 20,000 a month before I graduate?” Go three levels deep and end in yes or no questions.",
+      "check": [
+       {
+        "kind": "Recall",
+        "q": "What does MECE mean, in plain words?",
+        "points": [
+         "No overlaps between parts.",
+         "No gaps: together they cover the whole question.",
+         "I gave an example."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "What is wrong with splitting customers into “students, young people and employed people”?",
+        "points": [
+         "The groups overlap.",
+         "Some people are missing, such as retired people.",
+         "I offered a cleaner split."
+        ]
+       },
+       {
+        "kind": "Recall",
+        "q": "Split profit three levels down.",
+        "points": [
+         "Revenue and costs.",
+         "Revenue into price and units.",
+         "Costs into fixed and variable."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Lead with a hypothesis",
+      "aim": "Use a first guess to decide which evidence to collect.",
+      "read": [
+       {
+        "name": "USC Marshall, tackling case analysis",
+        "look": "Follow the three readings of a case. When does the working hypothesis appear?",
+        "url": "https://students.marshall.usc.edu/sites/default/files/2020-01/Tackling-Case-Analysis.pdf"
+       },
+       {
+        "name": "The McKinsey Podcast, seven steps",
+        "look": "Listen for how they choose which branches to drop.",
+        "url": "https://www.mckinsey.com/business-functions/strategy-and-corporate-finance/our-insights/how-to-master-the-seven-step-problem-solving-process"
+       }
+      ],
+      "do": "Return to your income tree. Write a one-sentence hypothesis. For the three best branches, list what evidence would prove you wrong and where you would find it.",
+      "check": [
+       {
+        "kind": "Explain",
+        "q": "How is a hypothesis different from a conclusion?",
+        "points": [
+         "It is a guess made early so it can be tested.",
+         "It decides what evidence to look for.",
+         "I am willing to drop it."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "State your hypothesis and the evidence that would change your mind.",
+        "points": [
+         "It is one sentence.",
+         "It could be false.",
+         "The evidence is something I could actually get."
+        ]
+       },
+       {
+        "kind": "Recall",
+        "q": "How do you choose which branch to work on first?",
+        "points": [
+         "How much it matters to the result.",
+         "How much I can change it.",
+         "I work on branches that are both."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Solve a case with numbers",
+      "aim": "Find where a problem sits before explaining it.",
+      "read": [
+       {
+        "name": "USC Marshall, the internal profit problem",
+        "look": "Read the case where profit falls while sales hold steady. Which branch can you close at once?",
+        "url": "https://students.marshall.usc.edu/sites/default/files/2020-01/Tackling-Case-Analysis.pdf"
+       },
+       {
+        "name": "Your profit tree",
+        "look": "Keep it beside you and cross out branches as the numbers rule them out."
+       }
+      ],
+      "do": "Case: a clinic’s monthly profit fell from KES 600,000 to KES 200,000. Patients rose from 1,000 to 1,100. The average fee fell from KES 2,000 to KES 1,800. Costs rose from KES 1,400,000 to KES 1,780,000. Place every number on your tree.",
+      "check": [
+       {
+        "kind": "Work it out",
+        "q": "How much of the fall comes from revenue and how much from costs?",
+        "points": [
+         "Revenue moved from 2,000,000 to 1,980,000, a fall of 20,000.",
+         "Costs rose by 380,000.",
+         "Costs explain 95% of the 400,000 fall."
+        ]
+       },
+       {
+        "kind": "Work it out",
+        "q": "More patients came, so why did revenue fall?",
+        "points": [
+         "The average fee fell by 10%.",
+         "That outweighed 10% more patients.",
+         "1.10 × 0.90 is 0.99, so revenue fell by 1%."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "What are the next three questions you would ask?",
+        "points": [
+         "One splits costs into fixed and variable.",
+         "One asks what changed and when.",
+         "One asks why the average fee fell.",
+         "I did not suggest a solution yet."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Recommend and defend",
+      "aim": "Turn the tree into a plan a director would approve.",
+      "read": [
+       {
+        "name": "Your clinic tree",
+        "look": "Which two branches hold most of the answer?"
+       },
+       {
+        "name": "Harvard Kennedy School, policy memos",
+        "look": "See how a table of options against criteria supports a recommendation.",
+        "url": "https://www.hks.harvard.edu/sites/default/files/Academic%20Dean%27s%20Office/communications_program/digital_resources/REV%202026_how_to_pol_mem.pdf"
+       }
+      ],
+      "do": "New facts: the clinic opened on Sundays, which added KES 300,000 of staff cost and brought in 60 patients a month. Build an options table: close Sundays, change the staffing, or raise Sunday demand.",
+      "check": [
+       {
+        "kind": "Work it out",
+        "q": "Does Sunday opening pay for itself at an average fee of KES 1,800?",
+        "points": [
+         "Sundays bring in KES 108,000.",
+         "They cost KES 300,000 in staff.",
+         "They lose about KES 192,000 a month before other effects."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "What do you recommend to the director?",
+        "points": [
+         "I chose one option.",
+         "I used at least two criteria, such as money and patient access.",
+         "I gave a trial period and a target.",
+         "I said what I would check first, such as whether patients would come on other days."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "The director says “Sundays are for the community. We are not closing.” How do you respond?",
+        "points": [
+         "I treated that as a real goal, not an obstacle.",
+         "I offered an option that keeps some access.",
+         "I stated the monthly cost of the choice.",
+         "I asked how much the clinic is willing to spend on it."
+        ]
+       }
+      ]
+     }
+    ],
+    "write": [
+     {
+      "kind": "Memo",
+      "title": "Why the clinic’s profit fell and what to do",
+      "reader": "The clinic director",
+      "brief": "Recommend one option on Sunday opening, with a target and a review date.",
+      "outline": [
+       "Your recommendation",
+       "Where the KES 400,000 went",
+       "Three options against your criteria",
+       "First steps, and when to review"
+      ],
+      "words": "350 to 450 words",
+      "checklist": [
+       "The recommendation comes first.",
+       "The numbers add up to 400,000.",
+       "I compare options with the same criteria.",
+       "Community access is taken seriously.",
+       "There is a review date."
+      ]
+     },
+     {
+      "kind": "Essay",
+      "title": "Can structured problem solving make people less creative?",
+      "reader": "A mixed group of designers and consultants",
+      "brief": "Take a side and use your own tree as evidence.",
+      "outline": [
+       "Your position",
+       "What structure protects you from",
+       "What it can make you miss",
+       "The best objection, and your reply",
+       "How to use both in one project"
+      ],
+      "words": "700 to 900 words",
+      "checklist": [
+       "My position is clear.",
+       "I use my own work as evidence.",
+       "I use at least one source.",
+       "I answer the objection fairly."
+      ]
+     },
+     {
+      "kind": "Short paper",
+      "title": "A problem worth solving in my community",
+      "reader": "Someone who could fund a small pilot",
+      "brief": "Choose a real problem. Build the tree, test two branches with public data and propose a pilot.",
+      "outline": [
+       "The problem, measured",
+       "The issue tree",
+       "What the evidence says on two branches",
+       "Options and criteria",
+       "The pilot: cost, time and success measure",
+       "Risks and sources"
+      ],
+      "words": "1,200 to 1,500 words",
+      "checklist": [
+       "The problem has a number attached.",
+       "The first level has no overlaps or gaps.",
+       "Evidence is linked.",
+       "The pilot could fail, and I say how we would know.",
+       "The cost is realistic."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "thirty-second-pitch",
+   "stream": "independent",
+   "subject": "Communication",
+   "title": "Explaining your work in 30 seconds",
+   "goal": "Say who you are, what you do and what you want, in under a minute, so that people ask more.",
+   "steps": [
+    {
+     "title": "What goes in",
+     "text": "MIT’s careers office suggests 30 to 60 seconds: your name, course and year, what interests you, relevant experience, something you achieved, and what you are looking for.",
+     "task": "Write one line for each part."
+    },
+    {
+     "title": "End with a question",
+     "text": "Finish by asking the listener something linked to their work, and not something you could easily search for. It turns a speech into a conversation.",
+     "task": "Write two questions for a director at a company you admire."
+    },
+    {
+     "title": "Practise until it sounds natural",
+     "text": "Research the person or company first. Practice reduces nerves. Stand well, smile, and speak as you would to a colleague.",
+     "task": "Record it. Cut one sentence. Record it again and compare."
+    }
+   ],
+   "learn": [
+    {
+     "tool": "MIT Career Advising, develop your elevator pitch",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Read the outline and the two sample pitches.",
+     "url": "https://capd.mit.edu/resources/develop-your-elevator-pitch/",
+     "way": "Read"
+    },
+    {
+     "tool": "Hands-on",
+     "where": "Private space",
+     "min": 10,
+     "do": "Record three takes on your phone. Listen only for filler words and speed.",
+     "way": "Practise"
+    },
+    {
+     "tool": "Claude",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Test it on a busy listener.",
+     "prompt": "Act as a busy Nairobi director at a networking event. I will type my 30-second pitch. Tell me what you remember, what confused you, and whether you would keep talking. Then ask me one hard follow-up question.",
+     "way": "AI"
+    },
+    {
+     "tool": "Mentor",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Say it to someone senior. Ask: \"What would you say I do?\" If the answer is wrong, change the pitch.",
+     "way": "Talk"
+    },
+    {
+     "way": "Watch",
+     "tool": "University of Arizona",
+     "where": "Anywhere",
+     "min": 15,
+     "do": "Watch how to turn a pitch into a conversation. Note one question to ask before you talk about yourself.",
+     "url": "https://career.arizona.edu/videos/designing-your-career-the-elevator-conversation/"
+    },
+    {
+     "way": "Build",
+     "tool": "Three versions",
+     "where": "Desk",
+     "min": 15,
+     "do": "Write one pitch each for a recruiter, a founder and a director. Change what they care about, not who you are."
+    },
+    {
+     "way": "Listen",
+     "tool": "Your own recording",
+     "where": "Anywhere",
+     "min": 5,
+     "do": "Record it, wait an hour, then listen as if you were the director."
+    },
+    {
+     "way": "Observe",
+     "tool": "Introductions around you",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Notice how three people introduce themselves. Write what made you want to hear more."
+    },
+    {
+     "way": "Teach",
+     "tool": "Swap with a friend",
+     "where": "Anywhere",
+     "min": 10,
+     "do": "Pitch each other’s work instead of your own. If they get yours wrong, simplify it."
+    }
+   ],
+   "facts": [
+    "A pitch should last about 30 to 60 seconds.",
+    "It can cover your name, year and course, area of interest, relevant experience, achievements and what you are seeking.",
+    "Research the employer or person before you speak.",
+    "Ask a question connected to their work, not one that is easily searched.",
+    "Practice helps with nerves. Body language and a smile matter."
+   ],
+   "sources": [
+    {
+     "name": "MIT Career Advising, develop your elevator pitch",
+     "url": "https://capd.mit.edu/resources/develop-your-elevator-pitch/"
+    }
+   ],
+   "questions": [
+    {
+     "level": "Recall",
+     "step": 1,
+     "q": "How long should the pitch be?",
+     "options": [
+      "30 to 60 seconds",
+      "Under 10 seconds",
+      "Two to three minutes",
+      "Five minutes"
+     ],
+     "answer": 0,
+     "why": "It is long enough to be useful and short enough to invite a reply."
+    },
+    {
+     "level": "Understand",
+     "step": 2,
+     "q": "Why end with a question?",
+     "options": [
+      "It turns your pitch into a conversation",
+      "It hides what you want",
+      "It fills the time",
+      "It shows you did no research"
+     ],
+     "answer": 0,
+     "why": "You want the listener to talk. That is how you learn what they need."
+    },
+    {
+     "level": "Apply",
+     "step": 2,
+     "q": "You meet a director of an insurance company. Which question is best?",
+     "options": [
+      "Which customers are hardest for you to reach with motor cover?",
+      "What does your company do?",
+      "Are you hiring?",
+      "How old is your company?"
+     ],
+     "answer": 0,
+     "why": "It is about their work and shows thought. You could look up the others in a minute."
+    },
+    {
+     "level": "Apply",
+     "step": 1,
+     "q": "Which line is the strongest?",
+     "options": [
+      "I built a tool that ten small shops use each week to track stock",
+      "I am a hard-working and passionate person",
+      "I am interested in many different things",
+      "I have excellent communication skills"
+     ],
+     "answer": 0,
+     "why": "It is specific and can be checked. The others could describe anyone. Use only results that are true for you."
+    },
+    {
+     "level": "Scenario",
+     "step": 3,
+     "q": "You are 20 seconds in and the director checks their phone. What do you do?",
+     "options": [
+      "Stop, and ask one question about their work",
+      "Speak faster to finish",
+      "Repeat your strongest point more loudly",
+      "Hand over your CV and walk away"
+     ],
+     "answer": 0,
+     "why": "Attention has gone, so more talking will not help. A good question gives them a reason to return."
+    },
+    {
+     "level": "Scenario",
+     "step": 3,
+     "q": "Afterwards, a mentor says, \"So you are looking for a job in IT?\" You want to do product and strategy work. What do you change?",
+     "options": [
+      "The line on what you want, so it names the role and the problem you solve",
+      "Nothing: they were not listening",
+      "Add more technical detail",
+      "Make the pitch two minutes long"
+     ],
+     "answer": 0,
+     "why": "What people remember is the test of a pitch. If they repeat the wrong thing, the wording needs work."
+    }
+   ],
+   "day": "2027-01-10",
+   "deep": {
+    "question": "How do you make a busy person want a second conversation with you?",
+    "blocks": [
+     {
+      "title": "Find your raw material",
+      "aim": "Collect true, specific stories before you write a pitch.",
+      "read": [
+       {
+        "name": "University of Washington, the STAR method",
+        "look": "Note the four parts, and the advice to be specific about your own role.",
+        "url": "https://www.washington.edu/advancement/grow-your-career-in-university-advancement/prepare-for-your-university-advancement-interview-using-the-star-method/"
+       },
+       {
+        "name": "Simon Fraser University, tell your story",
+        "look": "Look for how to use courses and projects when you have little work experience.",
+        "url": "https://www.sfu.ca/students/career/explore/tell-your-story.html"
+       }
+      ],
+      "do": "Write four short STAR stories: something you built with AI, one from your business, one team moment and one that went wrong. Add a number to each if you honestly can.",
+      "check": [
+       {
+        "kind": "Recall",
+        "q": "What does each letter of STAR stand for?",
+        "points": [
+         "Situation.",
+         "Task.",
+         "Action.",
+         "Result, including what I learned."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "Write your best story in five sentences.",
+        "points": [
+         "It says what I did, not only “we”.",
+         "The result is specific.",
+         "Everything in it is true.",
+         "It takes under a minute to say."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "Which of your four stories would you tell a product manager, and which an investor? Why?",
+        "points": [
+         "I matched the story to what they care about.",
+         "I chose different ones, or changed the emphasis."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Write three versions",
+      "aim": "Shape one core message for different listeners.",
+      "read": [
+       {
+        "name": "MIT Career Advising, elevator pitch",
+        "look": "Mark the parts of both sample pitches. Which part would you cut first?",
+        "url": "https://capd.mit.edu/resources/develop-your-elevator-pitch/"
+       },
+       {
+        "name": "University of Arizona, the elevator conversation",
+        "look": "Watch how a pitch becomes a conversation. Where does the other person start talking?",
+        "url": "https://career.arizona.edu/videos/designing-your-career-the-elevator-conversation/"
+       }
+      ],
+      "do": "Write a pitch for a fintech product manager, one for an investment analyst and one for a relative who asks what you study. End each with a question.",
+      "check": [
+       {
+        "kind": "Apply",
+        "q": "Say version one aloud and time it. Write it here as you said it.",
+        "points": [
+         "It lasted 30 to 60 seconds.",
+         "It says what I am looking for.",
+         "It ends with a question about their work."
+        ]
+       },
+       {
+        "kind": "Apply",
+        "q": "Explain your degree to your relative in two sentences.",
+        "points": [
+         "No technical words.",
+         "It says who benefits.",
+         "I would say it this way in real life."
+        ]
+       },
+       {
+        "kind": "Recall",
+        "q": "What makes a closing question strong?",
+        "points": [
+         "It connects to their work.",
+         "It cannot be answered with a quick search.",
+         "It invites a story or opinion."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Prepare for the real person",
+      "aim": "Research someone well enough to ask a question they enjoy.",
+      "read": [
+       {
+        "name": "Duke University, informational interviewing",
+        "look": "Note the length of a good request, the example questions and when to follow up.",
+        "url": "https://careerhub.students.duke.edu/resources/informational-interviewing-guide/"
+       },
+       {
+        "name": "One company’s own website or annual report",
+        "look": "Find one recent decision you would like to understand. Safaricom’s report works well if you have no one in mind.",
+        "url": "https://www.safaricom.co.ke/annualreport_2025/wp-content/uploads/2025/08/safaricom-financial-statements.pdf"
+       }
+      ],
+      "do": "Choose one person you would like to learn from. Write five facts from public work pages, three questions and a request of under 150 words. Keep it as a draft until you decide to send it.",
+      "check": [
+       {
+        "kind": "Apply",
+        "q": "Write the request.",
+        "points": [
+         "It is under 150 words.",
+         "It says why this person.",
+         "It asks to learn, not for a job.",
+         "It suggests a short time, such as 20 minutes."
+        ]
+       },
+       {
+        "kind": "Recall",
+        "q": "What do you do after the conversation?",
+        "points": [
+         "Thank them within 24 hours.",
+         "Mention something that helped.",
+         "Say what I will do next."
+        ]
+       },
+       {
+        "kind": "Explain",
+        "q": "Why is “Can I pick your brain?” a weak request?",
+        "points": [
+         "It is not specific.",
+         "It does not say how long it takes.",
+         "It leaves the other person to do the work."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Handle the hard moments",
+      "aim": "Stay calm and useful when the conversation does not follow your plan.",
+      "read": [
+       {
+        "name": "Your three pitches",
+        "look": "Which sentence sounds least like you? Change it."
+       },
+       {
+        "name": "Your four STAR stories",
+        "look": "Which story answers “Why should I trust someone still in university?”"
+       }
+      ],
+      "do": "Record yourself answering the three scenarios below. Listen once for speed and once for filler words. Then write your improved answers.",
+      "check": [
+       {
+        "kind": "Scenario",
+        "q": "A director says “I have two minutes. What do you want?”",
+        "points": [
+         "I answered the question first.",
+         "I gave one piece of proof.",
+         "I made a small, specific request.",
+         "I finished in under a minute."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "An interviewer says “You are only in your second year.”",
+        "points": [
+         "I agreed with the fact without apologising.",
+         "I gave evidence of work I have done.",
+         "I said how I learn or check my work.",
+         "I did not exaggerate."
+        ]
+       },
+       {
+        "kind": "Scenario",
+        "q": "You forget your words halfway through. What do you do?",
+        "points": [
+         "I pause or say it simply.",
+         "I return to one core sentence.",
+         "I ask a question to restart the conversation."
+        ]
+       }
+      ]
+     }
+    ],
+    "write": [
+     {
+      "kind": "Memo",
+      "title": "A one-page introduction to me",
+      "reader": "A fintech product manager who has never met you",
+      "brief": "Persuade them that a 20-minute conversation is worth it. Use only true claims.",
+      "outline": [
+       "Who you are and what you are looking for",
+       "Two pieces of proof",
+       "Why their work interests you",
+       "Your specific request"
+      ],
+      "words": "250 to 350 words",
+      "checklist": [
+       "The request is clear in the first paragraph.",
+       "Both proofs are specific and true.",
+       "It shows I know their work.",
+       "It sounds like me when read aloud."
+      ]
+     },
+     {
+      "kind": "Essay",
+      "title": "Is confidence something you have or something you practise?",
+      "reader": "Students who dread networking",
+      "brief": "Argue your view with one of your own stories and one source.",
+      "outline": [
+       "Your position",
+       "A story that shows it",
+       "What a source adds",
+       "The best objection, and your reply",
+       "One thing the reader can try this week"
+      ],
+      "words": "700 to 900 words",
+      "checklist": [
+       "My position is clear.",
+       "My story is specific.",
+       "I use a source accurately.",
+       "The last paragraph gives one real action."
+      ]
+     },
+     {
+      "kind": "Short paper",
+      "title": "My professional story, with evidence",
+      "reader": "A mentor who will challenge it",
+      "brief": "Set out where you are going, what proves you can get there and what is missing.",
+      "outline": [
+       "Where I am going and why",
+       "Three strengths, each with a STAR story",
+       "The gaps, stated honestly",
+       "What I will do in the next six months",
+       "Questions for my mentor"
+      ],
+      "words": "1,200 to 1,500 words",
+      "checklist": [
+       "Each strength has proof.",
+       "The gaps are real ones.",
+       "The plan has dates.",
+       "The questions are specific.",
+       "Nothing is exaggerated."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
